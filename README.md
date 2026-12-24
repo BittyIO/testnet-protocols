@@ -6,6 +6,7 @@ Aave, Sky and Lido, so the smart wallet can be tested without depending on anybo
 | Folder | What |
 |---|---|
 | `test-coins` | The test dollars, shown as USDC and USDT in the apps |
+| `market` | Stand-ins for the mainnets' crypto, stocks and funds, with their pools and prices |
 | `bridge` | Our bridge between the two testnets, the adapters for it and for Sky, and the owner scripts |
 | `aave`, `sky`, `lido` | Deployments of the real protocols on Sepolia, and their addresses |
 | `lib/protocol-store` | Bitty's adapters, as a submodule |

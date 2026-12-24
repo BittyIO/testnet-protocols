@@ -1,0 +1,2 @@
+@openzeppelin/contracts/=../lib/protocol-store/lib/openzeppelin-contracts/contracts/
+forge-std/=../lib/protocol-store/lib/forge-std/src/
