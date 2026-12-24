@@ -15,13 +15,14 @@ if [ ! -x $T/cast ]; then
     *) echo "no Foundry build for this machine" >&2; exit 1 ;;
   esac
   url=https://github.com/foundry-rs/foundry/releases/download/v$V/foundry_v${V}_$p
-  tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
-  echo "Foundry $V…"
+  tmp=$(mktemp -d)
+  echo "Downloading Foundry $V"
   curl -fsSL "$url.tar.gz" -o "$tmp/f.tar.gz"
   want=$(curl -fsSL "$url.sha256" | grep -oE '[0-9a-f]{64}' | head -1)
   got=$(shasum -a 256 "$tmp/f.tar.gz" | cut -d' ' -f1)
   [ -n "$want" ] && [ "$want" = "$got" ] || { echo "the download does not match its checksum" >&2; exit 1; }
   mkdir -p $T; tar -xzf "$tmp/f.tar.gz" -C $T
+  rm -rf "$tmp"
 fi
 $T/cast --version | head -1
 [ "${1:-}" = tools ] && exit 0
