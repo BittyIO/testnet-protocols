@@ -1,0 +1,10 @@
+.tools/
+node_modules/
+out/
+cache/
+broadcast/
+.DS_Store
+.env*
+*.key
+deploy-params-*.rendered.toml
+bridge/deployments/fork*

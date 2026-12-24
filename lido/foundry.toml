@@ -1,0 +1,17 @@
+[profile.default]
+src = "script"
+out = "out"
+script = "script"
+libs = ["../lib/protocol-store/lib"]
+remappings = ["forge-std/=../lib/protocol-store/lib/forge-std/src/"]
+fs_permissions = [
+    { access = "read", path = "../lido-core/deployed-sepolia-bitty.json" },
+    { access = "read", path = "../lib/protocol-store/out" },
+]
+
+[rpc_endpoints]
+sepolia = "https://ethereum-sepolia-rpc.publicnode.com"
+fork = "http://127.0.0.1:8555"
+
+[lint]
+lint_on_build = false

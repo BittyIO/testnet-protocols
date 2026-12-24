@@ -1,0 +1,159 @@
+diff --git a/hardhat.config.ts b/hardhat.config.ts
+index 21c3adf..d015b20 100644
+--- a/hardhat.config.ts
++++ b/hardhat.config.ts
+@@ -82,7 +82,8 @@ const config: HardhatUserConfig = {
+     "sepolia": {
+       url: process.env.SEPOLIA_RPC_URL || RPC_URL,
+       chainId: 11155111,
+-      accounts: loadAccounts("sepolia"),
++      // Bitty: the key comes from the shell (read -s), never from a plaintext accounts.json.
++      accounts: process.env.PK ? [process.env.PK] : loadAccounts("sepolia"),
+     },
+     "hoodi": {
+       url: process.env.HOODI_RPC_URL || RPC_URL,
+diff --git a/scripts/scratch/steps/0100-deploy-circuit-breaker.ts b/scripts/scratch/steps/0100-deploy-circuit-breaker.ts
+index cf609a8..54af6a3 100644
+--- a/scripts/scratch/steps/0100-deploy-circuit-breaker.ts
++++ b/scripts/scratch/steps/0100-deploy-circuit-breaker.ts
+@@ -84,7 +84,8 @@ export async function main() {
+       `--private-key ${privateKey}`,
+       "--broadcast",
+       // Override forge gas estimation until the CI Foundry version supports Amsterdam gas accounting (EIP-8037).
+-      "--gas-limit 16000000",
++      // Bitty: Sepolia runs Amsterdam, where deploying code costs far more than 16M allows.
++      `--gas-limit ${process.env.GAS_LIMIT || 16000000}`,
+     ];
+ 
+     if (process.env.ETHERSCAN_API_KEY) {
+diff --git a/scripts/scratch/steps/0140-plug-staking-modules.ts b/scripts/scratch/steps/0140-plug-staking-modules.ts
+index f94f5dd..3c629f7 100644
+--- a/scripts/scratch/steps/0140-plug-staking-modules.ts
++++ b/scripts/scratch/steps/0140-plug-staking-modules.ts
+@@ -2,7 +2,7 @@ import { ethers } from "hardhat";
+ 
+ import { Burner, ConsolidationMigrator, StakingRouter, TriggerableWithdrawalsGateway } from "typechain-types";
+ 
+-import { ether, HASH_CONSENSUS_FAR_FUTURE_EPOCH, impersonate, WithdrawalCredentialsType } from "lib";
++import { ether, HASH_CONSENSUS_FAR_FUTURE_EPOCH, impersonate, log, WithdrawalCredentialsType } from "lib";
+ import { loadContract } from "lib/contract";
+ import { makeTx } from "lib/deploy";
+ import { streccak } from "lib/keccak";
+@@ -169,6 +169,12 @@ async function enableExternalModule(
+   state: ReturnType<typeof readNetworkState>,
+   deployer: string,
+ ) {
++  // Bitty: these calls impersonate the Agent, which only a local fork allows. On a real network CSM
++  // and CMv2 stay paused; stETH staking and withdrawals do not need them.
++  if (process.env.SKIP_EXTERNAL_MODULE_ENABLE === "true") {
++    log(`Skipping enabling ${setup.moduleLabel}: it needs the Agent, which a real network cannot impersonate`);
++    return;
++  }
+   const agent = state[Sk.appAgent].proxy.address;
+   const agentSigner = await impersonate(agent, ether("1"));
+ 
+diff --git a/scripts/utils/execution-delegation-framework.ts b/scripts/utils/execution-delegation-framework.ts
+index 93d259f..ec9f0b3 100644
+--- a/scripts/utils/execution-delegation-framework.ts
++++ b/scripts/utils/execution-delegation-framework.ts
+@@ -149,7 +149,21 @@ export async function deployExecutionDelegationFramework(
+     } as unknown as NodeJS.ProcessEnv;
+ 
+     log("Deploying Execution Delegation Framework from external repo...");
+-    run("just", ["deploy-local-devnet", chainId.toString(), `--private-key=${privateKey}`], tmpDir, externalEnv);
++    // Bitty: EDF's justfile always speaks plain http to ANVIL_IP_ADDR:ANVIL_PORT, which an https RPC
++    // such as Sepolia's refuses, so the real URL is set directly. On Amsterdam (EIP-8037) forge's own
++    // simulation underprices calls into contracts the script just created, hence the margin.
++    const justSet = rpcUrl.startsWith("https:") ? ["--set", "anvil_rpc_url", rpcUrl] : [];
++    const forgeGas = [
++      "--gas-estimate-multiplier=300",
++      ...(process.env.ETH_GAS_PRICE ? [`--with-gas-price=${process.env.ETH_GAS_PRICE}`] : []),
++      ...(process.env.ETH_PRIORITY_GAS_PRICE ? [`--priority-gas-price=${process.env.ETH_PRIORITY_GAS_PRICE}`] : []),
++    ];
++    run(
++      "just",
++      [...justSet, "deploy-local-devnet", chainId.toString(), `--private-key=${privateKey}`, ...forgeGas],
++      tmpDir,
++      externalEnv,
++    );
+ 
+     await warmUpJsonRpcProvider();
+ 
+diff --git a/scripts/utils/staking-modules.ts b/scripts/utils/staking-modules.ts
+index ce353ce..b128f1d 100644
+--- a/scripts/utils/staking-modules.ts
++++ b/scripts/utils/staking-modules.ts
+@@ -159,6 +159,19 @@ function getRpcHostPort(rpcUrl: string) {
+   };
+ }
+ 
++// Bitty: the modules' justfile always speaks plain http to ANVIL_IP_ADDR:ANVIL_PORT, which an https RPC
++// such as Sepolia's refuses, so the real URL is set directly. On Amsterdam (EIP-8037) forge's own
++// simulation underprices calls into contracts the script just created, hence the margin.
++function bittyJustArgs(rpcUrl: string, cmdOptions: string[]) {
++  const justSet = rpcUrl.startsWith("https:") ? ["--set", "anvil_rpc_url", rpcUrl] : [];
++  const forgeGas = [
++    "--gas-estimate-multiplier=300",
++    ...(process.env.ETH_GAS_PRICE ? [`--with-gas-price=${process.env.ETH_GAS_PRICE}`] : []),
++    ...(process.env.ETH_PRIORITY_GAS_PRICE ? [`--priority-gas-price=${process.env.ETH_PRIORITY_GAS_PRICE}`] : []),
++  ];
++  return [...justSet, ...cmdOptions, ...forgeGas];
++}
++
+ function run(command: string, args: string[], cwd: string, env: NodeJS.ProcessEnv) {
+   execFileSync(command, args, {
+     cwd,
+@@ -167,6 +180,29 @@ function run(command: string, args: string[], cwd: string, env: NodeJS.ProcessEn
+   });
+ }
+ 
++// Bitty: forge can fail after a complete broadcast, when a load-balanced RPC still reports the old nonce
++// ("provider nonce ... is still behind expected nonce"), and the temp dir holding the addresses is then
++// deleted. The deploy script writes its artifact before broadcasting, so it is accepted only if every
++// address it lists has code on chain, which a partial broadcast cannot satisfy.
++async function runDeploy(args: string[], cwd: string, env: NodeJS.ProcessEnv, artifactPath: string) {
++  try {
++    run("just", args, cwd, env);
++    return;
++  } catch (e) {
++    if (!fs.existsSync(artifactPath)) throw e;
++    const artifact = readArtifact(artifactPath);
++    const addresses = Object.values(artifact)
++      .flatMap((v) => (Array.isArray(v) ? v : [v]))
++      .filter((v): v is string => typeof v === "string" && ethers.isAddress(v) && v !== ethers.ZeroAddress);
++    if (addresses.length === 0) throw e;
++    await new Promise((r) => setTimeout(r, 15_000));
++    for (const a of addresses) {
++      if ((await ethers.provider.getCode(a)) === "0x") throw e;
++    }
++    log.warning(`just failed after deploying all ${addresses.length} artifact addresses; continuing with them`);
++  }
++}
++
+ export function readArtifact(artifactPath: string): ExternalDeployArtifact {
+   if (!fs.existsSync(artifactPath)) {
+     throw new Error(`External staking module deploy artifact not found at ${artifactPath}`);
+@@ -399,8 +435,9 @@ export async function deployStakingModules(state: DeploymentState): Promise<void
+         artifactsFile = `upgrade-${chain}.json`;
+       }
+       cmdOptions.push(`--private-key=${privateKey}`);
+-      run("just", cmdOptions, tmpDir, externalEnv);
+-      const artifact = readArtifact(path.join(tmpDir, artifactsDir, "csm", artifactsFile));
++      const csmPath = path.join(tmpDir, artifactsDir, "csm", artifactsFile);
++      await runDeploy(bittyJustArgs(rpcUrl, cmdOptions), tmpDir, externalEnv, csmPath);
++      const artifact = readArtifact(csmPath);
+       saveCSMArtifact(state, artifact, isScratch);
+       log(`Community Staking Module deployed at: ${cy(artifact.CSModule!)}`);
+       log.emptyLine();
+@@ -414,8 +451,9 @@ export async function deployStakingModules(state: DeploymentState): Promise<void
+       cmdOptions.push("deploy-curated");
+       cmdOptions.push(`--private-key=${privateKey}`);
+       const artifactsFile = `deploy-${chain}.json`;
+-      run("just", cmdOptions, tmpDir, externalEnv);
+-      const artifact = readArtifact(path.join(tmpDir, artifactsDir, "curated", artifactsFile));
++      const curatedPath = path.join(tmpDir, artifactsDir, "curated", artifactsFile);
++      await runDeploy(bittyJustArgs(rpcUrl, cmdOptions), tmpDir, externalEnv, curatedPath);
++      const artifact = readArtifact(curatedPath);
+       saveCuratedArtifact(state, artifact);
+       log(`Curated Module v2 deployed at: ${cy(artifact.CuratedModule!)}`);
+       log.emptyLine();

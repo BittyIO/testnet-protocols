@@ -1,0 +1,28 @@
+[submodule "lib/protocol-store"]
+	path = lib/protocol-store
+	url = https://github.com/BittyIO/protocol-store
+[submodule "aave/lib/aave-v3-origin"]
+	path = aave/lib/aave-v3-origin
+	url = https://github.com/aave-dao/aave-v3-origin
+[submodule "sky/lib/dss"]
+	path = sky/lib/dss
+	url = https://github.com/sky-ecosystem/dss.git
+[submodule "sky/lib/dss-lite-psm"]
+	path = sky/lib/dss-lite-psm
+	url = https://github.com/sky-ecosystem/dss-lite-psm.git
+[submodule "sky/lib/forge-std"]
+	path = sky/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "sky/lib/openzeppelin-contracts-upgradeable"]
+	path = sky/lib/openzeppelin-contracts-upgradeable
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable.git
+[submodule "sky/lib/sdai"]
+	path = sky/lib/sdai
+	url = https://github.com/sky-ecosystem/sdai.git
+[submodule "sky/lib/usds"]
+	path = sky/lib/usds
+	url = https://github.com/sky-ecosystem/usds.git
+[submodule "lido-core"]
+	path = lido-core
+	url = https://github.com/lidofinance/core
+	ignore = dirty

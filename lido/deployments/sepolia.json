@@ -1,0 +1,2112 @@
+{
+  "accounting": {
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x893bD6881869784282A7DbC1De785C2fe20C7524",
+      "constructorArgs": [
+        "0xD272467540bA1992B6c74aCf16920Baef32e7C4a",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/Accounting.sol",
+      "address": "0xD272467540bA1992B6c74aCf16920Baef32e7C4a",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37"
+      ]
+    }
+  },
+  "accountingOracle": {
+    "deployParameters": {
+      "consensusVersion": 6
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xb451670156Bc07f8EC06BC272dB12A4CC43993ee",
+      "constructorArgs": [
+        "0x9FEEde49B55a65567046B51B1C25a390C8748488",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/oracle/AccountingOracle.sol",
+      "address": "0x9FEEde49B55a65567046B51B1C25a390C8748488",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        12,
+        1655733600
+      ]
+    }
+  },
+  "apmRegistryFactory": {
+    "contract": "@aragon/os/contracts/factory/APMRegistryFactory.sol",
+    "address": "0x7f7ca0299a0DdFae93a39F012fBd57451Fcdc433",
+    "constructorArgs": [
+      "0x97f16F0446B61d3a9076A640C035Bb39E02B9694",
+      "0x33B7Aa6CEcDd22aB6c694476d4FD6e9E8e103af8",
+      "0xee0e688C748782125095Cc92989C70fA022a4D12",
+      "0x1049cEC8a531d956A3360372CE72b121c4F4216F",
+      "0x0A6fB41B7df1a8bA135a046F977bA950A2c0Ba20",
+      "0x0000000000000000000000000000000000000000"
+    ]
+  },
+  "app:aragon-agent": {
+    "implementation": {
+      "contract": "@aragon/apps-agent/contracts/Agent.sol",
+      "address": "0x31D7106D431F3Dd2A16046c7982aA9413069d955",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "aragon-agent",
+      "fullName": "aragon-agent.lidopm.eth",
+      "id": "0x701a4fd1f5174d12a0f1d9ad2c88d0ad11ab6aad0ac72b7d9ce621815f8016a9",
+      "repo": {
+        "proxy": {
+          "address": "0xaf67b24042DBF3c12B7399e281110b7959A29fc6"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0x701a4fd1f5174d12a0f1d9ad2c88d0ad11ab6aad0ac72b7d9ce621815f8016a9",
+        "0x8129fc1c"
+      ]
+    }
+  },
+  "app:aragon-finance": {
+    "implementation": {
+      "contract": "@aragon/apps-finance/contracts/Finance.sol",
+      "address": "0x4e64505E69329Ad9100dE984e3bEe012b007fEA5",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "aragon-finance",
+      "fullName": "aragon-finance.lidopm.eth",
+      "id": "0x5c9918c99c4081ca9459c178381be71d9da40e49e151687da55099c49a4237f1",
+      "repo": {
+        "proxy": {
+          "address": "0x9c74DC5151e392106B654C6A131287edeC72DfAF"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0xA1118AD70BdF7EFd6C40D67467d689aCf1017E8e",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0x5c9918c99c4081ca9459c178381be71d9da40e49e151687da55099c49a4237f1",
+        "0x1798de8100000000000000000000000048e0455f31fb309d92cf1282c4e76ed05b30ecbb0000000000000000000000000000000000000000000000000000000000278d00"
+      ]
+    }
+  },
+  "app:aragon-token-manager": {
+    "implementation": {
+      "contract": "@aragon/apps-lido/apps/token-manager/contracts/TokenManager.sol",
+      "address": "0xC713D95d49B2147f3b64aD1c4630Ed12D5ae8DA8",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "aragon-token-manager",
+      "fullName": "aragon-token-manager.lidopm.eth",
+      "id": "0xcd567bdf93dd0f6acc3bc7f2155f83244d56a65abbfbefb763e015420102c67b",
+      "repo": {
+        "proxy": {
+          "address": "0xC53E74f8a4AB8223E694FA983c0C5f798F1C10e8"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0x2b25aF131D64EbFBb0833FCaf0bA0B91DDd15461",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0xcd567bdf93dd0f6acc3bc7f2155f83244d56a65abbfbefb763e015420102c67b",
+        "0x"
+      ]
+    }
+  },
+  "app:aragon-voting": {
+    "implementation": {
+      "contract": "@aragon/apps-lido/apps/voting/contracts/Voting.sol",
+      "address": "0xf83A3b5ca85f882671C63eCacC73bBB04783E843",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "aragon-voting",
+      "fullName": "aragon-voting.lidopm.eth",
+      "id": "0x0abcd104777321a82b010357f20887d61247493d89d2e987ff57bcecbde00e1e",
+      "repo": {
+        "proxy": {
+          "address": "0xc20f3cBe61a12981a315589CBC4c53B819D8Dde0"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0x84EC9537B115FEfB804EB383f2Da2F70935bDc96",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0x0abcd104777321a82b010357f20887d61247493d89d2e987ff57bcecbde00e1e",
+        "0x13e09453000000000000000000000000e44eb2c6070cc055bc0fdbad1ed2e733b553ab5900000000000000000000000000000000000000000000000006f05b59d3b2000000000000000000000000000000000000000000000000000000b1a2bc2ec50000000000000000000000000000000000000000000000000000000000000000012c000000000000000000000000000000000000000000000000000000000000003c"
+      ]
+    }
+  },
+  "app:lido": {
+    "deployParameters": {
+      "depositsReserveTarget": "0"
+    },
+    "implementation": {
+      "contract": "contracts/0.4.24/Lido.sol",
+      "address": "0x2E2F76ee28a6b2D23AEDaF49E2449b7307d6A95d",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "lido",
+      "fullName": "lido.lidopm.eth",
+      "id": "0x3ca7c3e38968823ccb4c78ea688df41356f182ae1d159e4ee608d30d68cef320",
+      "repo": {
+        "proxy": {
+          "address": "0x33d2181a939c3B599b329ca36CabA121F06Eb3Dd"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0x3ca7c3e38968823ccb4c78ea688df41356f182ae1d159e4ee608d30d68cef320",
+        "0x"
+      ]
+    }
+  },
+  "app:node-operators-registry": {
+    "implementation": {
+      "contract": "contracts/0.4.24/nos/NodeOperatorsRegistry.sol",
+      "address": "0x911De9b9680CD9f245a9300fa5cB0dC84dfb6d5E",
+      "constructorArgs": []
+    },
+    "aragonApp": {
+      "name": "node-operators-registry",
+      "fullName": "node-operators-registry.lidopm.eth",
+      "id": "0x7071f283424072341f856ac9e947e7ec0eb68719f757a7e785979b6b8717579d",
+      "repo": {
+        "proxy": {
+          "address": "0xc1524DE3FC4F353d3d0338901095e3B7D81ce6B7"
+        }
+      }
+    },
+    "proxy": {
+      "address": "0xFc4e8800fa1C258fe5931f58F1f92B3ff711C7e8",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0x7071f283424072341f856ac9e947e7ec0eb68719f757a7e785979b6b8717579d",
+        "0x"
+      ]
+    }
+  },
+  "app:simple-dvt": {
+    "aragonApp": {
+      "name": "simple-dvt",
+      "fullName": "simple-dvt.lidopm.eth",
+      "id": "0xe1635b63b5f7b5e545f2a637558a4029dea7905361a2f0fc28c66e9136cf86a4"
+    },
+    "proxy": {
+      "address": "0x431FC86AF4d625ee9cC097dDc73FFD597957BCAe",
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0xe1635b63b5f7b5e545f2a637558a4029dea7905361a2f0fc28c66e9136cf86a4",
+        "0x"
+      ]
+    }
+  },
+  "aragon-acl": {
+    "implementation": {
+      "contract": "@aragon/os/contracts/acl/ACL.sol",
+      "address": "0xF70eBA0DaB460858E5088AF7117E5454edc16eE8",
+      "constructorArgs": []
+    },
+    "proxy": {
+      "address": "0x923972b67FfE3fea6B287BBf318aEAdC15984d54",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0xe3262375f45a6e2026b7e7b18c2b807434f2508fe1a2a3dfb493c7df8f4aad6a",
+        "0x00"
+      ],
+      "contract": "@aragon/os/contracts/apps/AppProxyUpgradeable.sol"
+    },
+    "aragonApp": {
+      "name": "aragon-acl",
+      "id": "0xe3262375f45a6e2026b7e7b18c2b807434f2508fe1a2a3dfb493c7df8f4aad6a"
+    }
+  },
+  "aragon-apm-registry": {
+    "implementation": {
+      "contract": "@aragon/os/contracts/apm/APMRegistry.sol",
+      "address": "0x33B7Aa6CEcDd22aB6c694476d4FD6e9E8e103af8",
+      "constructorArgs": []
+    },
+    "proxy": {
+      "address": "0x13aC5e87e52338175CA66D2e15d618E11348CDFf",
+      "contract": "@aragon/os/contracts/apm/APMRegistry.sol"
+    }
+  },
+  "aragon-evm-script-registry": {
+    "proxy": {
+      "address": "0x53C5B7241EBD88e1a604438afe091ffE54657BEc",
+      "constructorArgs": [
+        "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+        "0xddbcfd564f642ab5627cf68b9b7d374fb4f8a36e941a75d89c87998cef03bd61",
+        "0x8129fc1c"
+      ],
+      "contract": "@aragon/os/contracts/apps/AppProxyPinned.sol"
+    },
+    "aragonApp": {
+      "name": "aragon-evm-script-registry",
+      "id": "0xddbcfd564f642ab5627cf68b9b7d374fb4f8a36e941a75d89c87998cef03bd61"
+    },
+    "implementation": {
+      "address": "0x59D858bbe267EE473783058cbcc02e68fEc0de66",
+      "contract": "@aragon/os/contracts/evmscript/EVMScriptRegistry.sol",
+      "constructorArgs": []
+    }
+  },
+  "aragon-kernel": {
+    "implementation": {
+      "contract": "@aragon/os/contracts/kernel/Kernel.sol",
+      "address": "0x1DC6a243C5355D3fdcCcC1Ec220dDcF6a5CBeA20",
+      "constructorArgs": [
+        true
+      ]
+    },
+    "proxy": {
+      "address": "0xBE2B8AF5f1b7689691EcDd901251De39b17C7ddb",
+      "contract": "@aragon/os/contracts/kernel/KernelProxy.sol",
+      "constructorArgs": [
+        "0x1DC6a243C5355D3fdcCcC1Ec220dDcF6a5CBeA20"
+      ]
+    }
+  },
+  "aragon-repo-base": {
+    "contract": "@aragon/os/contracts/apm/Repo.sol",
+    "address": "0xee0e688C748782125095Cc92989C70fA022a4D12",
+    "constructorArgs": []
+  },
+  "aragonEnsLabelName": "aragonpm",
+  "aragonID": {
+    "address": "0xEF65F79dFB5C8796e255DC432b94a9540ba12EA1",
+    "contract": "@aragon/id/contracts/FIFSResolvingRegistrar.sol",
+    "constructorArgs": [
+      "0x0A6fB41B7df1a8bA135a046F977bA950A2c0Ba20",
+      "0xD67C9731f4bEa48772e1aA1eD5AF84Ce0878CD3b",
+      "0x7e74a86b6e146964fb965db04dc2590516da77f720bb6759337bf5632415fd86"
+    ]
+  },
+  "beaconChainDepositor": {
+    "contract": "contracts/0.8.25/lib/BeaconChainDepositor.sol",
+    "address": "0x48b3c34e7A0c4dc6B6fE141D587319Bf0B5bD880",
+    "constructorArgs": []
+  },
+  "burner": {
+    "deployParameters": {
+      "totalCoverSharesBurnt": "0",
+      "totalNonCoverSharesBurnt": "0"
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xdB9C2535a25BE89E8741F098fC94b1A5AB618f62",
+      "constructorArgs": [
+        "0x5d1E18A95155b6E908636744a4cFDa26FF0bED34",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/Burner.sol",
+      "address": "0x5d1E18A95155b6E908636744a4cFDa26FF0bED34",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37"
+      ]
+    }
+  },
+  "callsScript": {
+    "address": "0xA14f572bBaC99Ec9795a2C94FC2291144252bC74",
+    "contract": "@aragon/os/contracts/evmscript/executors/CallsScript.sol",
+    "constructorArgs": []
+  },
+  "chainId": 11155111,
+  "chainSpec": {
+    "slotsPerEpoch": 32,
+    "secondsPerSlot": 12,
+    "genesisTime": 1655733600,
+    "depositContract": "0x2D4542b8e94eBD1Aa3E42B1d56e9CF2e6b09f3E8",
+    "genesisForkVersion": "0x90000069"
+  },
+  "circuitBreaker": {
+    "address": "0x1B63Cb1A7BfBC1Bdad79998Ec70EfB85587e9f30",
+    "deployParameters": {
+      "minPauseDuration": 300,
+      "maxPauseDuration": 5184000,
+      "minHeartbeatInterval": 300,
+      "maxHeartbeatInterval": 94608000,
+      "initialPauseDuration": 1814400,
+      "initialHeartbeatInterval": 31536000
+    }
+  },
+  "consolidationBus": {
+    "deployParameters": {
+      "initialBatchSize": 350,
+      "initialMaxGroupsInBatch": 10,
+      "initialExecutionDelay": 0
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x4c564241Aa840bfd5691b75fB99c2F4ccce4D51c",
+      "constructorArgs": [
+        "0x118Ea6A60Fd2fe134a3dBFaA4E26e5995dE861d4",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/consolidation/ConsolidationBus.sol",
+      "address": "0x118Ea6A60Fd2fe134a3dBFaA4E26e5995dE861d4",
+      "constructorArgs": [
+        "0x29b529913F2314b0505e328001cC3f2d25478410"
+      ]
+    }
+  },
+  "consolidationGateway": {
+    "deployParameters": {
+      "maxConsolidationRequestsLimit": 2900,
+      "consolidationsPerFrame": 1,
+      "frameDurationInSec": 36,
+      "gIFirstValidatorPrev": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "gIFirstValidatorCurr": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "pivotSlot": 0
+    },
+    "contract": "contracts/0.8.25/consolidation/ConsolidationGateway.sol",
+    "address": "0x29b529913F2314b0505e328001cC3f2d25478410",
+    "constructorArgs": [
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      2900,
+      1,
+      36,
+      "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "0x0000000000000000000000000000000000000000000000000096000000000028",
+      0
+    ]
+  },
+  "consolidationMigrator": {
+    "deployParameters": {
+      "sourceModuleId": 1,
+      "targetModuleId": 4
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xD71627A5FB961eA6A37909dC9B64a0A43af6244d",
+      "constructorArgs": [
+        "0x571F7562B9207b1042624E8F2dA07bD8f0aF4ED3",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/consolidation/ConsolidationMigrator.sol",
+      "address": "0x571F7562B9207b1042624E8F2dA07bD8f0aF4ED3",
+      "constructorArgs": [
+        "0x64FAA2328b668D95a48C53aBbfEB7158BfBE2c64",
+        "0x4c564241Aa840bfd5691b75fB99c2F4ccce4D51c",
+        1,
+        4
+      ]
+    }
+  },
+  "createAppReposTx": "0x41fee35b528909537e507e955bd65b80381181f48cddda665ddff9634f1e9ec4",
+  "daoAragonId": "lido-dao",
+  "daoFactory": {
+    "address": "0x97f16F0446B61d3a9076A640C035Bb39E02B9694",
+    "contract": "@aragon/os/contracts/factory/DAOFactory.sol",
+    "constructorArgs": [
+      "0x1DC6a243C5355D3fdcCcC1Ec220dDcF6a5CBeA20",
+      "0xF70eBA0DaB460858E5088AF7117E5454edc16eE8",
+      "0x55740A53A298337EA5B22AaB782159d2dA92e9CC"
+    ]
+  },
+  "daoInitialSettings": {
+    "voting": {
+      "minSupportRequired": "500000000000000000",
+      "minAcceptanceQuorum": "50000000000000000",
+      "voteDuration": 300,
+      "objectionPhaseDuration": 60
+    },
+    "fee": {
+      "totalPercent": 10,
+      "treasuryPercent": 50,
+      "nodeOperatorsPercent": 50
+    },
+    "token": {
+      "name": "TEST Lido DAO Token",
+      "symbol": "TLDO"
+    }
+  },
+  "dashboardImpl": {
+    "contract": "contracts/0.8.25/vaults/dashboard/Dashboard.sol",
+    "address": "0x9C2e6bCBF82E3DEC86E1fb7560159047A81654a6",
+    "constructorArgs": [
+      "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+      "0xaA9c457C156A674436A46f9E34943b421175F7e6",
+      "0x6C97F77C19272E804E23A7dfaAaECd8389BE2a8b",
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2"
+    ]
+  },
+  "delegationFactory": {
+    "address": "0xA5958C36E5988b56987E626cd77E3Ac8a5ab5250",
+    "contract": "external:execution-delegation-framework/src/DelegationFactory.sol:DelegationFactory",
+    "constructorArgs": [],
+    "deployArtifact": {
+      "ChainId": 11155111,
+      "DelegationFactory": "0xA5958C36E5988b56987E626cd77E3Ac8a5ab5250",
+      "delegation-creation-code-hash": "0x5a2b70f4a86f8d4c6311c937ce10c868f237de838867c47224620c70985dd2c5",
+      "factory-creation-code-hash": "0xa3905627944a91e9fe6100a35a5a6abb6a06de0d2796170df750d4a2c7bb6c43",
+      "git-ref": "557299104ad3eb1a74198933bd016328c490e276"
+    },
+    "runtimeCodeHash": "0x0898ad72098301345c44103c8aca22cd8a0a02a339bffe222c6487ec25ff3591",
+    "repository": "https://github.com/lidofinance/execution-delegation-framework.git",
+    "ref": "557299104ad3eb1a74198933bd016328c490e276"
+  },
+  "deployer": "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+  "depositContract": {
+    "contract": "contracts/0.6.11/deposit_contract.sol",
+    "address": "0x2D4542b8e94eBD1Aa3E42B1d56e9CF2e6b09f3E8",
+    "constructorArgs": []
+  },
+  "depositSecurityModule": {
+    "deployParameters": {
+      "maxOperatorsPerUnvetting": 200,
+      "pauseIntentValidityPeriodBlocks": 6646,
+      "usePredefinedAddressInstead": null
+    },
+    "contract": "contracts/0.8.9/DepositSecurityModule.sol",
+    "address": "0x980414831B794f135003Fa64C62cA1577228ab9c",
+    "constructorArgs": [
+      "0x2D4542b8e94eBD1Aa3E42B1d56e9CF2e6b09f3E8",
+      "0x64FAA2328b668D95a48C53aBbfEB7158BfBE2c64",
+      6646,
+      200
+    ]
+  },
+  "dummyEmptyContract": {
+    "contract": "contracts/0.8.9/utils/DummyEmptyContract.sol",
+    "address": "0x03023a13c88D13477a60f5500D2a6Fa37fC74bDC",
+    "constructorArgs": []
+  },
+  "easyTrackEVMScriptExecutor": {
+    "contract": "contracts/upgrade/mocks/EasyTrackEVMScriptExecutorStub.sol",
+    "address": "0x0FF82ad83B6c9739Ae37a0b82C34006230fAaE1B",
+    "constructorArgs": [],
+    "note": "It is a temporary stub for EasyTrack deployment"
+  },
+  "eip712StETH": {
+    "contract": "contracts/0.8.9/EIP712StETH.sol",
+    "address": "0xefE67eebFC1F6e57D20fC8929Ee7Eb43d0529cDA",
+    "constructorArgs": [
+      "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37"
+    ]
+  },
+  "ens": {
+    "address": "0x0A6fB41B7df1a8bA135a046F977bA950A2c0Ba20",
+    "constructorArgs": [],
+    "contract": "@aragon/os/contracts/lib/ens/ENS.sol"
+  },
+  "ensFactory": {
+    "contract": "@aragon/os/contracts/factory/ENSFactory.sol",
+    "address": "0x90E9be46d0e5B2F76F5109F5581E48a79A10EdaB",
+    "constructorArgs": []
+  },
+  "ensNode": {
+    "nodeName": "aragonpm.eth",
+    "nodeIs": "0x9065c3e7f7b7ef1ef4e53d2d0b8e0cef02874ab020c1ece79d5f0d3d0111c0ba"
+  },
+  "ensSubdomainRegistrar": {
+    "implementation": {
+      "contract": "@aragon/os/contracts/ens/ENSSubdomainRegistrar.sol",
+      "address": "0x1049cEC8a531d956A3360372CE72b121c4F4216F",
+      "constructorArgs": []
+    }
+  },
+  "evmScriptRegistryFactory": {
+    "contract": "@aragon/os/contracts/factory/EVMScriptRegistryFactory.sol",
+    "address": "0x55740A53A298337EA5B22AaB782159d2dA92e9CC",
+    "constructorArgs": []
+  },
+  "executionLayerRewardsVault": {
+    "contract": "contracts/0.8.9/LidoExecutionLayerRewardsVault.sol",
+    "address": "0x39561Ed22A50c121de25Fcb01742da1Fa27b1364",
+    "constructorArgs": [
+      "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+      "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB"
+    ]
+  },
+  "hashConsensusForAccountingOracle": {
+    "deployParameters": {
+      "fastLaneLengthSlots": 10,
+      "epochsPerFrame": 3
+    },
+    "contract": "contracts/0.8.9/oracle/HashConsensus.sol",
+    "address": "0xc7E1b4Fc591120Bd7Ad771C03BC1D94617268d9e",
+    "constructorArgs": [
+      32,
+      12,
+      1655733600,
+      3,
+      10,
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      "0xb451670156Bc07f8EC06BC272dB12A4CC43993ee"
+    ]
+  },
+  "hashConsensusForValidatorsExitBusOracle": {
+    "deployParameters": {
+      "fastLaneLengthSlots": 10,
+      "epochsPerFrame": 4
+    },
+    "contract": "contracts/0.8.9/oracle/HashConsensus.sol",
+    "address": "0x8EC772554e0E6Ca286507dC91f7A50BF1B5Cc70B",
+    "constructorArgs": [
+      32,
+      12,
+      1655733600,
+      4,
+      10,
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      "0xA4fd911207546a36B93C976790C94BEAe59b968D"
+    ]
+  },
+  "lazyOracle": {
+    "deployParameters": {
+      "quarantinePeriod": 259200,
+      "maxRewardRatioBP": 350,
+      "maxLidoFeeRatePerSecond": "180000000000000000"
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xDFB4A1c78AEC5264Fb44aDeAeF38D1e46Ef80a7e",
+      "constructorArgs": [
+        "0x67ecb59324D64db84c74c380668cD30df0F8B1e9",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/vaults/LazyOracle.sol",
+      "address": "0x67ecb59324D64db84c74c380668cD30df0F8B1e9",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2"
+      ]
+    }
+  },
+  "ldo": {
+    "address": "0xE44eb2c6070cc055bc0fdBAD1ed2e733B553aB59",
+    "contract": "@aragon/minime/contracts/MiniMeToken.sol",
+    "constructorArgs": [
+      "0xef6398b58acaAf987E617074B6C2F2027cd8E711",
+      "0x0000000000000000000000000000000000000000",
+      0,
+      "TEST Lido DAO Token",
+      18,
+      "TLDO",
+      true
+    ]
+  },
+  "lidoApm": {
+    "deployArguments": [
+      "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae",
+      "0x90a9580abeb24937fc658e497221c81ce8553b560304f9525821f32b17dbdaec"
+    ],
+    "deployTx": "0x34c6bab08944e4daaaeaf875b0541cb643620a59025684bbc2c42eaec54d354e",
+    "address": "0xf9F830F4d7Fe62dAb4047AA0d7E24ffF3412C7D0"
+  },
+  "lidoApmEnsName": "lidopm.eth",
+  "lidoApmEnsRegDurationSec": 94608000,
+  "lidoLocator": {
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      "constructorArgs": [
+        "0x03023a13c88D13477a60f5500D2a6Fa37fC74bDC",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/LidoLocator.sol",
+      "address": "0x56f19DDF9Ff5265B397196325efF75CE54b2eC3F",
+      "constructorArgs": [
+        {
+          "accountingOracle": "0xb451670156Bc07f8EC06BC272dB12A4CC43993ee",
+          "depositSecurityModule": "0x980414831B794f135003Fa64C62cA1577228ab9c",
+          "elRewardsVault": "0x39561Ed22A50c121de25Fcb01742da1Fa27b1364",
+          "lido": "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+          "oracleReportSanityChecker": "0x44BbF5fB2148ed13c74E422EFe8404E8b39e3293",
+          "postTokenRebaseReceiver": "0xeE5E52Aec2BdAAf4b3D2547974C1F6B726879984",
+          "burner": "0xdB9C2535a25BE89E8741F098fC94b1A5AB618f62",
+          "stakingRouter": "0x64FAA2328b668D95a48C53aBbfEB7158BfBE2c64",
+          "treasury": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+          "validatorsExitBusOracle": "0xA4fd911207546a36B93C976790C94BEAe59b968D",
+          "withdrawalQueue": "0x53F86703Dc96EE8a07A6a0040f8C41d065c737B4",
+          "withdrawalVault": "0xF24436eC979Db349f0135bf791951C4B79325AD7",
+          "validatorExitDelayVerifier": "0x7Bf4Fa75641fFFA29B0b160246CC215360EDce45",
+          "triggerableWithdrawalsGateway": "0x41a286C545c663010E925c24112B6F4A268b6fF0",
+          "consolidationGateway": "0x29b529913F2314b0505e328001cC3f2d25478410",
+          "oracleDaemonConfig": "0xa9f5C035742Bf33bb3276905976A01a759E4F462",
+          "accounting": "0x893bD6881869784282A7DbC1De785C2fe20C7524",
+          "predepositGuarantee": "0x6828B6B91EC34690e0ff46f34CD23139b47E0Db8",
+          "wstETH": "0xaA9c457C156A674436A46f9E34943b421175F7e6",
+          "vaultHub": "0x6C97F77C19272E804E23A7dfaAaECd8389BE2a8b",
+          "vaultFactory": "0xD3649d06577E736C0eB720C3A8FeaA3069Ea3B4c",
+          "lazyOracle": "0xDFB4A1c78AEC5264Fb44aDeAeF38D1e46Ef80a7e",
+          "operatorGrid": "0x75a2a7Df6e6b393142c9586750473EE6892E100c",
+          "topUpGateway": "0x1E8207f752Bf16Cfd679ecB332a2f1cDCfd16B93"
+        }
+      ]
+    }
+  },
+  "lidoTemplate": {
+    "contract": "contracts/0.4.24/template/LidoTemplate.sol",
+    "address": "0xDf7EeA5F869131Ded87025F7bD7207D5e240295d",
+    "constructorArgs": [
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      "0x97f16F0446B61d3a9076A640C035Bb39E02B9694",
+      "0x0A6fB41B7df1a8bA135a046F977bA950A2c0Ba20",
+      "0xef6398b58acaAf987E617074B6C2F2027cd8E711",
+      "0xEF65F79dFB5C8796e255DC432b94a9540ba12EA1",
+      "0x7f7ca0299a0DdFae93a39F012fBd57451Fcdc433"
+    ],
+    "deployBlock": 12243359
+  },
+  "lidoTemplateCreateStdAppReposTx": "0xf30a99fdc2e76e4f7b4aab870c91c3ba186a5b730e68b47ddeed1e37d73ecf58",
+  "lidoTemplateNewDaoTx": "0xea4dcf262a8816e152083e3c9ae5bbbd30697da9f83c86757dcf04a2ef11a353",
+  "minFirstAllocationStrategy": {
+    "contract": "contracts/common/lib/MinFirstAllocationStrategy.sol",
+    "address": "0x45292f1a55ada7E6214776C275df47fb1eF188Ca",
+    "constructorArgs": []
+  },
+  "miniMeTokenFactory": {
+    "address": "0xef6398b58acaAf987E617074B6C2F2027cd8E711",
+    "contract": "@aragon/minime/contracts/MiniMeToken.sol",
+    "constructorArgs": [],
+    "contractName": "MiniMeTokenFactory"
+  },
+  "networkId": 11155111,
+  "nodeOperatorsRegistry": {
+    "deployParameters": {
+      "stakingModuleName": "curated-onchain-v1",
+      "stakingModuleTypeId": "curated-onchain-v1",
+      "stuckPenaltyDelay": 172800
+    }
+  },
+  "operatorGrid": {
+    "deployParameters": {
+      "defaultTierParams": {
+        "shareLimitInEther": "0",
+        "reserveRatioBP": 5000,
+        "forcedRebalanceThresholdBP": 4975,
+        "infraFeeBP": 100,
+        "liquidityFeeBP": 650,
+        "reservationFeeBP": 0
+      }
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x75a2a7Df6e6b393142c9586750473EE6892E100c",
+      "constructorArgs": [
+        "0x5678d0211e49A138b997ec6F8E575823061e8523",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/vaults/OperatorGrid.sol",
+      "address": "0x5678d0211e49A138b997ec6F8E575823061e8523",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2"
+      ]
+    }
+  },
+  "oracleDaemonConfig": {
+    "deployParameters": {
+      "NORMALIZED_CL_REWARD_PER_EPOCH": 64,
+      "NORMALIZED_CL_REWARD_MISTAKE_RATE_BP": 1000,
+      "REBASE_CHECK_NEAREST_EPOCH_DISTANCE": 1,
+      "REBASE_CHECK_DISTANT_EPOCH_DISTANCE": 23,
+      "VALIDATOR_DELAYED_TIMEOUT_IN_SLOTS": 7200,
+      "VALIDATOR_DELINQUENT_TIMEOUT_IN_SLOTS": 28800,
+      "NODE_OPERATOR_NETWORK_PENETRATION_THRESHOLD_BP": 100,
+      "PREDICTION_DURATION_IN_SLOTS": 50400,
+      "FINALIZATION_MAX_NEGATIVE_REBASE_EPOCH_SHIFT": 1350,
+      "EXIT_EVENTS_LOOKBACK_WINDOW_IN_SLOTS": 7200
+    },
+    "contract": "contracts/0.8.9/OracleDaemonConfig.sol",
+    "address": "0xa9f5C035742Bf33bb3276905976A01a759E4F462",
+    "constructorArgs": [
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      []
+    ]
+  },
+  "oracleReportSanityChecker": {
+    "deployParameters": {
+      "annualBalanceIncreaseBPLimit": 1000,
+      "simulatedShareRateDeviationBPLimit": 250,
+      "maxItemsPerExtraDataTransaction": 8,
+      "maxNodeOperatorsPerExtraDataItem": 24,
+      "requestTimestampMargin": 128,
+      "maxPositiveTokenRebase": 5000000,
+      "clBalanceOraclesErrorUpperBPLimit": 50,
+      "exitedEthAmountPerDayLimit": 57600,
+      "appearedEthAmountPerDayLimit": 57600,
+      "maxEffectiveBalanceWeightWCType01": 32,
+      "maxEffectiveBalanceWeightWCType02": 2048,
+      "maxBalanceExitRequestedPerReportInEth": 19200,
+      "externalPendingBalanceCapEth": 300,
+      "consolidationEthAmountPerDayLimit": 93375,
+      "exitedValidatorEthAmountLimit": 32,
+      "maxCLBalanceDecreaseBP": 360
+    },
+    "contract": "contracts/0.8.9/sanity_checks/OracleReportSanityChecker.sol",
+    "address": "0x44BbF5fB2148ed13c74E422EFe8404E8b39e3293",
+    "constructorArgs": [
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      "0x893bD6881869784282A7DbC1De785C2fe20C7524",
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      {
+        "exitedEthAmountPerDayLimit": 57600,
+        "appearedEthAmountPerDayLimit": 57600,
+        "annualBalanceIncreaseBPLimit": 1000,
+        "simulatedShareRateDeviationBPLimit": 250,
+        "maxBalanceExitRequestedPerReportInEth": 19200,
+        "maxEffectiveBalanceWeightWCType01": 32,
+        "maxEffectiveBalanceWeightWCType02": 2048,
+        "maxItemsPerExtraDataTransaction": 8,
+        "maxNodeOperatorsPerExtraDataItem": 24,
+        "requestTimestampMargin": 128,
+        "maxPositiveTokenRebase": 5000000,
+        "maxCLBalanceDecreaseBP": 360,
+        "clBalanceOraclesErrorUpperBPLimit": 50,
+        "consolidationEthAmountPerDayLimit": 93375,
+        "exitedValidatorEthAmountLimit": 32,
+        "externalPendingBalanceCapEth": 300
+      }
+    ]
+  },
+  "predepositGuarantee": {
+    "deployParameters": {
+      "gIndex": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "gIndexAfterChange": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "changeSlot": 0
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x6828B6B91EC34690e0ff46f34CD23139b47E0Db8",
+      "constructorArgs": [
+        "0xa04713b1100BDE447cAE056D536607e745B9d879",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/vaults/predeposit_guarantee/PredepositGuarantee.sol",
+      "address": "0xa04713b1100BDE447cAE056D536607e745B9d879",
+      "constructorArgs": [
+        "0x90000069",
+        "0x0000000000000000000000000000000000000000000000000096000000000028",
+        "0x0000000000000000000000000000000000000000000000000096000000000028",
+        0
+      ]
+    }
+  },
+  "scratchDeployGasUsed": "1166971442",
+  "simpleDvt": {
+    "deployParameters": {
+      "stakingModuleName": "SimpleDVT",
+      "stakingModuleTypeId": "curated-onchain-v1",
+      "stuckPenaltyDelay": 432000
+    }
+  },
+  "sm:CM": {
+    "proxy": {
+      "address": "0x598FfCd7adc8dc6cFbFAE33ffe3246280baE94d8",
+      "contract": "external:staking-modules/src/CuratedModule.sol:CuratedModule",
+      "constructorArgs": []
+    },
+    "contracts": {
+      "module": {
+        "implementation": {
+          "address": "0x9478417DD39A5D91bc539d6671541A55A5242819"
+        },
+        "proxy": {
+          "address": "0x598FfCd7adc8dc6cFbFAE33ffe3246280baE94d8"
+        }
+      },
+      "accounting": {
+        "implementation": {
+          "address": "0x0BC28BE66C171b75bB85396E552A7b6E94936071"
+        },
+        "proxy": {
+          "address": "0xD7F26C7898954b3e3A598A91859B31c44d4eDFD3"
+        }
+      },
+      "parametersRegistry": {
+        "implementation": {
+          "address": "0xBC5165AC9A840bEF7CB25eb966EAb4b2BD81a824"
+        },
+        "proxy": {
+          "address": "0x87093D11Ba2133FaF7a6b97d1E51c9b7b1B6431E"
+        }
+      },
+      "feeOracle": {
+        "implementation": {
+          "address": "0xd7099a53dDB25628Cf53376411E2dFDB4b367981"
+        },
+        "proxy": {
+          "address": "0x23acFa1a711766303251852671B0Fff857549c37"
+        }
+      },
+      "feeDistributor": {
+        "implementation": {
+          "address": "0x51b9b6bC8C6b1A970B5Be07D91B87c48CfbafB0B"
+        },
+        "proxy": {
+          "address": "0xf42964e3B149Ba6986cabE6295abDc920e8E1d2B"
+        }
+      },
+      "exitPenalties": {
+        "implementation": {
+          "address": "0xc1E164dc2828464abB0e9EF38446d6Fe5F8D845B"
+        },
+        "proxy": {
+          "address": "0x12C2327D9603D7b500C28a5c35f467AcD4c5f1c3"
+        }
+      },
+      "strikes": {
+        "implementation": {
+          "address": "0xB57652FAe8B2527CB4f61CE4966D77980eFe4dD6"
+        },
+        "proxy": {
+          "address": "0x14d66f594FA1D6A59e6Ca16485e7E1e2f0Fb8678"
+        }
+      },
+      "metaRegistry": {
+        "implementation": {
+          "address": "0xf60949d523Eb2842B80fDdcB3E610E286CCf0E5e"
+        },
+        "proxy": {
+          "address": "0x3E198b9B8cdC046694d64F4aa36883580A3C1952"
+        }
+      },
+      "gateFactory": {
+        "address": "0x51d8E4eDBFf7CC277A3D5f6a3d0456ba56e9DaF7"
+      },
+      "verifier": {
+        "address": "0xbbAf27e3C58c47e9A5e6d04CC545049e5C40e78c"
+      },
+      "curatedGates": {
+        "addresses": [
+          "0xCF9e1fbEB875410643C1A557Ea417f2CD7b15784",
+          "0xc085F8B770448eb3c4721B49454d31d4f26Fce91",
+          "0x39862FEed8A0520a45ba8E34995Cd09C49fB11bE",
+          "0x2Dfe8AF674e95912d593ed1e9E312ae9305c9bCd",
+          "0x0400dcF38aC74EC462e57a2ed5837CC0e639C120",
+          "0x8a956111a2D10e15e54d76c8B8d53e288e319CA6",
+          "0xb4d26751B97F5ccC33f3edbB00952FB6FB105034"
+        ]
+      }
+    },
+    "deployArtifact": {
+      "Accounting": "0xD7F26C7898954b3e3A598A91859B31c44d4eDFD3",
+      "AccountingImpl": "0x0BC28BE66C171b75bB85396E552A7b6E94936071",
+      "ChainId": 11155111,
+      "CircuitBreaker": "0x1B63Cb1A7BfBC1Bdad79998Ec70EfB85587e9f30",
+      "CuratedDeployParams": {
+        "capellaSlot": 6209536,
+        "proxyAdmin": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "defaultBondCurve": [
+          [
+            1,
+            11000000000000000000
+          ],
+          [
+            2,
+            1000000000000000000
+          ]
+        ],
+        "maxBondLockPeriod": 604800,
+        "defaultKeysLimit": 100,
+        "defaultSyncWeight": 2,
+        "gIFirstHistoricalSummary": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "defaultAttestationsWeight": 54,
+        "defaultKeyRemovalCharge": 0,
+        "easyTrackEVMScriptExecutor": "0x84EC9537B115FEfB804EB383f2Da2F70935bDc96",
+        "verifierGloasSlot": 137438953440,
+        "generalDelayedPenaltyReporter": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "aragonAgent": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "fastLaneLengthSlots": 0,
+        "defaultStrikesThreshold": 3,
+        "clGenesisTime": 1655733600,
+        "defaultRewardShareBP": 6250,
+        "penaltiesManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "minBondLockPeriod": 86400,
+        "gIFirstValidator": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "setOperatorInfoManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "curatedGates": [
+          {
+            "params": {
+              "exitDelayFee": {
+                "value": 0,
+                "isValue": false
+              },
+              "avgPerfLeewayData": [],
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "strikesThreshold": {
+                "value": 0,
+                "isValue": false
+              },
+              "generalDelayedPenaltyAdditionalFine": {
+                "value": 0,
+                "isValue": false
+              },
+              "badPerformancePenalty": {
+                "isValue": false,
+                "value": 0
+              },
+              "keysLimit": {
+                "isValue": true,
+                "value": 80
+              },
+              "blocksWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "syncWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "metaRegistryBondCurveWeight": {
+                "isValue": true,
+                "value": 50000
+              },
+              "allowedExitDelay": {
+                "isValue": false,
+                "value": 0
+              },
+              "maxElWithdrawalRequestFee": {
+                "isValue": false,
+                "value": 0
+              },
+              "rewardShareData": [],
+              "strikesLifetimeFrames": {
+                "value": 0,
+                "isValue": false
+              }
+            },
+            "bondCurve": [],
+            "name": "Professional Operator Gate",
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "treeCid": "TODO: ipfs-cid-cohort-a"
+          },
+          {
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ],
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "name": "Professional Trusted Operator Gate",
+            "params": {
+              "rewardShareData": [
+                [
+                  1,
+                  8750
+                ]
+              ],
+              "generalDelayedPenaltyAdditionalFine": {
+                "value": 50000000000000000,
+                "isValue": true
+              },
+              "badPerformancePenalty": {
+                "value": 0,
+                "isValue": false
+              },
+              "blocksWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "keysLimit": {
+                "isValue": true,
+                "value": 500
+              },
+              "strikesThreshold": {
+                "value": 0,
+                "isValue": false
+              },
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "allowedExitDelay": {
+                "value": 0,
+                "isValue": false
+              },
+              "maxElWithdrawalRequestFee": {
+                "value": 0,
+                "isValue": false
+              },
+              "metaRegistryBondCurveWeight": {
+                "isValue": true,
+                "value": 100000
+              },
+              "strikesLifetimeFrames": {
+                "isValue": false,
+                "value": 0
+              },
+              "avgPerfLeewayData": [],
+              "exitDelayFee": {
+                "value": 5000000000000000,
+                "isValue": true
+              },
+              "syncWeight": {
+                "value": 0,
+                "isValue": false
+              }
+            }
+          },
+          {
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "name": "Public Good Operator Gate",
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "params": {
+              "blocksWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "rewardShareData": [
+                [
+                  1,
+                  10000
+                ]
+              ],
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "generalDelayedPenaltyAdditionalFine": {
+                "value": 50000000000000000,
+                "isValue": true
+              },
+              "avgPerfLeewayData": [],
+              "exitDelayFee": {
+                "value": 5000000000000000,
+                "isValue": true
+              },
+              "maxElWithdrawalRequestFee": {
+                "value": 0,
+                "isValue": false
+              },
+              "metaRegistryBondCurveWeight": {
+                "isValue": true,
+                "value": 100000
+              },
+              "keysLimit": {
+                "value": 500,
+                "isValue": true
+              },
+              "strikesLifetimeFrames": {
+                "isValue": false,
+                "value": 0
+              },
+              "allowedExitDelay": {
+                "isValue": false,
+                "value": 0
+              },
+              "badPerformancePenalty": {
+                "isValue": false,
+                "value": 0
+              },
+              "strikesThreshold": {
+                "value": 0,
+                "isValue": false
+              },
+              "syncWeight": {
+                "value": 0,
+                "isValue": false
+              }
+            },
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ]
+          },
+          {
+            "params": {
+              "strikesLifetimeFrames": {
+                "value": 0,
+                "isValue": false
+              },
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "strikesThreshold": {
+                "isValue": false,
+                "value": 0
+              },
+              "allowedExitDelay": {
+                "value": 0,
+                "isValue": false
+              },
+              "avgPerfLeewayData": [],
+              "badPerformancePenalty": {
+                "value": 0,
+                "isValue": false
+              },
+              "keysLimit": {
+                "value": 500,
+                "isValue": true
+              },
+              "blocksWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "generalDelayedPenaltyAdditionalFine": {
+                "isValue": true,
+                "value": 50000000000000000
+              },
+              "syncWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "exitDelayFee": {
+                "isValue": true,
+                "value": 5000000000000000
+              },
+              "metaRegistryBondCurveWeight": {
+                "value": 100000,
+                "isValue": true
+              },
+              "maxElWithdrawalRequestFee": {
+                "isValue": false,
+                "value": 0
+              },
+              "rewardShareData": [
+                [
+                  1,
+                  10000
+                ]
+              ]
+            },
+            "name": "Decentralization Operator Gate",
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ]
+          },
+          {
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "name": "Extra Effort Operator Gate",
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ],
+            "params": {
+              "badPerformancePenalty": {
+                "isValue": false,
+                "value": 0
+              },
+              "strikesLifetimeFrames": {
+                "value": 0,
+                "isValue": false
+              },
+              "generalDelayedPenaltyAdditionalFine": {
+                "isValue": true,
+                "value": 50000000000000000
+              },
+              "keysLimit": {
+                "isValue": true,
+                "value": 500
+              },
+              "syncWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "blocksWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "metaRegistryBondCurveWeight": {
+                "value": 100000,
+                "isValue": true
+              },
+              "allowedExitDelay": {
+                "isValue": false,
+                "value": 0
+              },
+              "maxElWithdrawalRequestFee": {
+                "isValue": false,
+                "value": 0
+              },
+              "exitDelayFee": {
+                "value": 5000000000000000,
+                "isValue": true
+              },
+              "avgPerfLeewayData": [],
+              "rewardShareData": [
+                [
+                  1,
+                  10000
+                ]
+              ],
+              "strikesThreshold": {
+                "value": 0,
+                "isValue": false
+              }
+            },
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb"
+          },
+          {
+            "name": "Intra-Operator DVT Cluster Gate",
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ],
+            "params": {
+              "generalDelayedPenaltyAdditionalFine": {
+                "value": 50000000000000000,
+                "isValue": true
+              },
+              "maxElWithdrawalRequestFee": {
+                "value": 0,
+                "isValue": false
+              },
+              "allowedExitDelay": {
+                "value": 0,
+                "isValue": false
+              },
+              "syncWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "blocksWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "rewardShareData": [
+                [
+                  1,
+                  8750
+                ]
+              ],
+              "strikesLifetimeFrames": {
+                "value": 0,
+                "isValue": false
+              },
+              "badPerformancePenalty": {
+                "value": 0,
+                "isValue": false
+              },
+              "keysLimit": {
+                "value": 500,
+                "isValue": true
+              },
+              "attestationsWeight": {
+                "isValue": false,
+                "value": 0
+              },
+              "metaRegistryBondCurveWeight": {
+                "value": 100000,
+                "isValue": true
+              },
+              "avgPerfLeewayData": [],
+              "exitDelayFee": {
+                "isValue": true,
+                "value": 5000000000000000
+              },
+              "strikesThreshold": {
+                "value": 0,
+                "isValue": false
+              }
+            }
+          },
+          {
+            "bondCurve": [
+              [
+                1,
+                11000000000000000000
+              ],
+              [
+                2,
+                100000000000000000
+              ],
+              [
+                19,
+                700000000000000000
+              ]
+            ],
+            "treeRoot": "0x00000000000000000000000000000000000000000000000000000000aaaabbbb",
+            "params": {
+              "strikesThreshold": {
+                "isValue": false,
+                "value": 0
+              },
+              "metaRegistryBondCurveWeight": {
+                "value": 100000,
+                "isValue": true
+              },
+              "attestationsWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "allowedExitDelay": {
+                "isValue": false,
+                "value": 0
+              },
+              "exitDelayFee": {
+                "value": 5000000000000000,
+                "isValue": true
+              },
+              "maxElWithdrawalRequestFee": {
+                "isValue": false,
+                "value": 0
+              },
+              "syncWeight": {
+                "value": 0,
+                "isValue": false
+              },
+              "generalDelayedPenaltyAdditionalFine": {
+                "isValue": true,
+                "value": 50000000000000000
+              },
+              "avgPerfLeewayData": [],
+              "keysLimit": {
+                "value": 500,
+                "isValue": true
+              },
+              "strikesLifetimeFrames": {
+                "isValue": false,
+                "value": 0
+              },
+              "rewardShareData": [
+                [
+                  1,
+                  10000
+                ]
+              ],
+              "badPerformancePenalty": {
+                "value": 0,
+                "isValue": false
+              },
+              "blocksWeight": {
+                "isValue": false,
+                "value": 0
+              }
+            },
+            "treeCid": "TODO: ipfs-cid-cohort-a",
+            "name": "Intra-Operator DVT Cluster Plus Gate"
+          }
+        ],
+        "defaultAvgPerfLeewayBP": 10000,
+        "gIFirstWithdrawal": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "oracleMembers": [],
+        "hashConsensusQuorum": 0,
+        "chargePenaltyRecipient": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "defaultQueuePriority": 0,
+        "defaultQueueMaxDeposits": 4294967295,
+        "defaultBadPerformancePenalty": 0,
+        "topUpAllocationEnabler": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "resealManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "curatedGatePauseManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "consensusVersion": 4,
+        "gIFirstBalanceNode": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "slotsPerEpoch": 32,
+        "minWithdrawalRatio": 9950,
+        "defaultAllowedExitDelay": 345600,
+        "defaultExitDelayFee": 10000000000000000,
+        "secondAdminAddress": "0x0000000000000000000000000000000000000000",
+        "secondsPerSlot": 12,
+        "oracleReportEpochsPerFrame": 3,
+        "bondLockPeriod": 86400,
+        "moduleType": "0x637572617465642d6f6e636861696e2d76320000000000000000000000000000",
+        "verifierWcType": 2,
+        "queueLowestPriority": 0,
+        "defaultGeneralDelayedPenaltyAdditionalFine": 100000000000000000,
+        "defaultStrikesLifetimeFrames": 6,
+        "defaultMaxElWithdrawalRequestFee": 100000000000000000,
+        "circuitBreakerPauser": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "verifierFirstSupportedSlot": 6209536,
+        "circuitBreaker": "0x1B63Cb1A7BfBC1Bdad79998Ec70EfB85587e9f30",
+        "lidoLocatorAddress": "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "defaultBlocksWeight": 8
+      },
+      "CuratedGateFactory": "0x51d8E4eDBFf7CC277A3D5f6a3d0456ba56e9DaF7",
+      "CuratedGateImpl": "0xdD9CdDc16Ab0aB2260CBF45eE816c09a72923452",
+      "CuratedGates": [
+        "0xCF9e1fbEB875410643C1A557Ea417f2CD7b15784",
+        "0xc085F8B770448eb3c4721B49454d31d4f26Fce91",
+        "0x39862FEed8A0520a45ba8E34995Cd09C49fB11bE",
+        "0x2Dfe8AF674e95912d593ed1e9E312ae9305c9bCd",
+        "0x0400dcF38aC74EC462e57a2ed5837CC0e639C120",
+        "0x8a956111a2D10e15e54d76c8B8d53e288e319CA6",
+        "0xb4d26751B97F5ccC33f3edbB00952FB6FB105034"
+      ],
+      "CuratedModule": "0x598FfCd7adc8dc6cFbFAE33ffe3246280baE94d8",
+      "CuratedModuleImpl": "0x9478417DD39A5D91bc539d6671541A55A5242819",
+      "Ejector": "0x73a88746c81C7A1fb1a650541e3A02e292bd38dB",
+      "ExitPenalties": "0x12C2327D9603D7b500C28a5c35f467AcD4c5f1c3",
+      "ExitPenaltiesImpl": "0xc1E164dc2828464abB0e9EF38446d6Fe5F8D845B",
+      "FeeDistributor": "0xf42964e3B149Ba6986cabE6295abDc920e8E1d2B",
+      "FeeDistributorImpl": "0x51b9b6bC8C6b1A970B5Be07D91B87c48CfbafB0B",
+      "FeeOracle": "0x23acFa1a711766303251852671B0Fff857549c37",
+      "FeeOracleImpl": "0xd7099a53dDB25628Cf53376411E2dFDB4b367981",
+      "HashConsensus": "0x76587b896E2C079277B7aAF3BcE4dF7b6a80ffF9",
+      "LidoLocator": "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      "MetaRegistry": "0x3E198b9B8cdC046694d64F4aa36883580A3C1952",
+      "MetaRegistryImpl": "0xf60949d523Eb2842B80fDdcB3E610E286CCf0E5e",
+      "ParametersRegistry": "0x87093D11Ba2133FaF7a6b97d1E51c9b7b1B6431E",
+      "ParametersRegistryImpl": "0xBC5165AC9A840bEF7CB25eb966EAb4b2BD81a824",
+      "ValidatorStrikes": "0x14d66f594FA1D6A59e6Ca16485e7E1e2f0Fb8678",
+      "ValidatorStrikesImpl": "0xB57652FAe8B2527CB4f61CE4966D77980eFe4dD6",
+      "Verifier": "0xbbAf27e3C58c47e9A5e6d04CC545049e5C40e78c",
+      "git-ref": "13d1861d1a7f4e3f80baccc962570db9ed77738e",
+      "ExternalLibraries": {
+        "AssetRecovererLib": "0x6b477f8C48DA06B4021208570351B4588AFb860B",
+        "BondCurvesLib": "0xc9642383759b516F8efd8CEeee610d01e92F7845",
+        "CuratedDepositAllocator": "0xcf71C6DE09E151A4a22a9088008cf3dB5CF8972d",
+        "GeneralPenalty": "0xA654B7A0c3a1EFEA36e39C9E84BFaE87fc99d77d",
+        "NOAddresses": "0xDA7caA74614fa78159FC12c7B24393b60442335E",
+        "NodeOperatorOps": "0x918161a20Fc4412644bC860A093b5C990a511cc7",
+        "StakeTracker": "0x1bcA367E64FEFf3D9CBf5cBff21fA54aa49E4AB0",
+        "WithdrawnValidatorLib": "0x75136D1334fAD208357f3Ef5465D0d572d24bb46"
+      }
+    }
+  },
+  "sm:CSM": {
+    "proxy": {
+      "address": "0x7aB93602cDD778dD81DFBfeB884EC95b79f91d46",
+      "contract": "external:staking-modules/src/CSModule.sol:CSModule",
+      "constructorArgs": []
+    },
+    "contracts": {
+      "module": {
+        "implementation": {
+          "address": "0xfD075E3c0241D0c45Fcd89063f056F15899B6A6D"
+        },
+        "proxy": {
+          "address": "0x7aB93602cDD778dD81DFBfeB884EC95b79f91d46"
+        }
+      },
+      "vettedGate": {
+        "implementation": {
+          "address": "0x3160667AEb82aE5175bB7A95f515FaaaeE889254"
+        },
+        "proxy": {
+          "address": "0x46cB56c9bDeBA06F10C723DcE6F95ff03A8ddf42"
+        }
+      },
+      "parametersRegistry": {
+        "implementation": {
+          "address": "0x1F504AD85FF84BD5B24C7A702AdB9C4288A635D7"
+        },
+        "proxy": {
+          "address": "0xA5420BA4D8966f346f8d03c27ae4623D4D3Bdf35"
+        }
+      },
+      "feeOracle": {
+        "implementation": {
+          "address": "0x02121f50E0fA6A80262f15185EBa461B96625e76"
+        },
+        "proxy": {
+          "address": "0x6b2974FF8cB41aBC533faf2817A27C22756fbCa7"
+        }
+      },
+      "accounting": {
+        "implementation": {
+          "address": "0xaD2067748d1270f4284bD8d672b803DF4bf57787"
+        },
+        "proxy": {
+          "address": "0x24d5E80DcEac6553D59D417cE58C4a4553bA7ACC"
+        }
+      },
+      "feeDistributor": {
+        "implementation": {
+          "address": "0x5C85Ced91a9d8b7f466a508CD0B50F3e6F1BB8De"
+        },
+        "proxy": {
+          "address": "0x0910939AC204EcC5C5dfCDC11F715719A06276b5"
+        }
+      },
+      "exitPenalties": {
+        "implementation": {
+          "address": "0xa28480BA07df06aC14dcA75DE0b083977d3B411a"
+        },
+        "proxy": {
+          "address": "0xF845D6520aC37ebe46C69eAB5862c1B5acC33b6b"
+        }
+      },
+      "strikes": {
+        "implementation": {
+          "address": "0x377daD7cC62Fad86FE85a2d4e963B3E416d80c73"
+        },
+        "proxy": {
+          "address": "0xB6939c6B2EA1A549C6a7Fce88F0c2174b0a34F41"
+        }
+      },
+      "verifier": {
+        "address": "0x5BC49e73FabE5FeD96e0630224208f65E2B0e198"
+      },
+      "permissionlessGate": {
+        "address": "0x06C625bb218fC01aCaDF00f0DC47CCdb76795051"
+      },
+      "ejector": {
+        "address": "0x8AC13cAa56f8350E73aC1dde5485008CfC3b17fC"
+      },
+      "identifiedDVTClusterGate": {
+        "address": "0xC26C90eC496Fc88C10fA3730E24336F35eD1de32"
+      }
+    },
+    "deployArtifact": {
+      "Accounting": "0x24d5E80DcEac6553D59D417cE58C4a4553bA7ACC",
+      "AccountingImpl": "0xaD2067748d1270f4284bD8d672b803DF4bf57787",
+      "CSModule": "0x7aB93602cDD778dD81DFBfeB884EC95b79f91d46",
+      "CSModuleImpl": "0xfD075E3c0241D0c45Fcd89063f056F15899B6A6D",
+      "ChainId": 11155111,
+      "CircuitBreaker": "0x1B63Cb1A7BfBC1Bdad79998Ec70EfB85587e9f30",
+      "DeployParams": {
+        "easyTrackEVMScriptExecutor": "0x84EC9537B115FEfB804EB383f2Da2F70935bDc96",
+        "maxBondLockPeriod": 604800,
+        "resealManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "moduleType": "0x636f6d6d756e6974792d6f6e636861696e2d7631000000000000000000000000",
+        "identifiedCommunityStakersGateRewardShareData": [
+          [
+            1,
+            10000
+          ],
+          [
+            17,
+            5834
+          ]
+        ],
+        "identifiedDVTClusterQueuePriority": 1,
+        "identifiedCommunityStakersGateName": "Identified Community Stakers Gate",
+        "secondsPerSlot": 12,
+        "defaultQueueMaxDeposits": 4294967295,
+        "identifiedDVTClusterGateTreeRoot": "0xb61a11aaa84f3956f54784f7e8548ff165cab8a4866f3950ea7edbc9cd19464e",
+        "identifiedCommunityStakersGateAttestationsWeight": 54,
+        "minBondLockPeriod": 86400,
+        "lidoLocatorAddress": "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "slotsPerEpoch": 32,
+        "gIFirstWithdrawal": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "defaultBondCurve": [
+          [
+            1,
+            2400000000000000000
+          ],
+          [
+            2,
+            1300000000000000000
+          ]
+        ],
+        "extraBondCurves": [],
+        "identifiedCommunityStakersGateExitDelayFee": 50000000000000000,
+        "identifiedDVTClusterRewardShareData": [
+          [
+            1,
+            5834
+          ],
+          [
+            65,
+            3334
+          ]
+        ],
+        "identifiedDVTClusterGateTreeCid": "bafkreiakdug6tbysfvwm5hoizdvmex4wxh3kfkjq6pfxxjp5cv4mrokdiq",
+        "identifiedCommunityStakersGateMaxElWithdrawalRequestFee": 100000000000000000,
+        "defaultKeyRemovalCharge": 50000000000000000,
+        "defaultAvgPerfLeewayBP": 450,
+        "penaltiesManager": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "defaultAttestationsWeight": 54,
+        "identifiedCommunityStakersGateKeyRemovalCharge": 10000000000000000,
+        "defaultExitDelayFee": 100000000000000000,
+        "secondAdminAddress": "0x0000000000000000000000000000000000000000",
+        "topUpQueueLimit": 0,
+        "identifiedCommunityStakersGateQueuePriority": 0,
+        "verifierGloasSlot": 137438953440,
+        "identifiedCommunityStakersGateTreeCid": "someCid",
+        "bondLockPeriod": 86400,
+        "hashConsensusQuorum": 0,
+        "gIFirstHistoricalSummary": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "defaultStrikesThreshold": 3,
+        "identifiedCommunityStakersGateCurveId": 2,
+        "fastLaneLengthSlots": 0,
+        "identifiedCommunityStakersGateTreeRoot": "0x00000000000000000000000000000000000000000000000000000000deadbeef",
+        "identifiedCommunityStakersGateStrikesThreshold": 4,
+        "identifiedCommunityStakersGateBadPerformancePenalty": 172000000000000000,
+        "identifiedCommunityStakersGateAvgPerfLeewayData": [
+          [
+            1,
+            500
+          ],
+          [
+            151,
+            300
+          ]
+        ],
+        "identifiedDVTClusterBondCurveId": 3,
+        "defaultQueuePriority": 5,
+        "defaultBlocksWeight": 8,
+        "identifiedCommunityStakersGateManager": "0x4AF43Ee34a6fcD1fEcA1e1F832124C763561dA53",
+        "gIFirstBalanceNode": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "generalDelayedPenaltyReporter": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "identifiedCommunityStakersGateGeneralDelayedPenaltyAdditionalFine": 50000000000000000,
+        "identifiedDVTClusterGateName": "Identified DVT Clusters Gate",
+        "verifierFirstSupportedSlot": 6209536,
+        "identifiedCommunityStakersGateBlocksWeight": 4,
+        "identifiedDVTClusterAllowedExitDelay": 432000,
+        "defaultStrikesLifetimeFrames": 6,
+        "consensusVersion": 4,
+        "defaultGeneralDelayedPenaltyAdditionalFine": 100000000000000000,
+        "defaultRewardShareBP": 10000,
+        "defaultBadPerformancePenalty": 100000000000000000,
+        "chargePenaltyRecipient": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "defaultMaxElWithdrawalRequestFee": 100000000000000000,
+        "capellaSlot": 6209536,
+        "identifiedCommunityStakersGateQueueMaxDeposits": 10,
+        "defaultKeysLimit": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "setResetBondCurveAddress": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "identifiedDVTClusterBondCurve": [
+          [
+            1,
+            1500000000000000000
+          ],
+          [
+            2,
+            500000000000000000
+          ]
+        ],
+        "identifiedDVTClusterKeyRemovalCharge": 10000000000000000,
+        "clGenesisTime": 1655733600,
+        "oracleMembers": [],
+        "gIFirstValidator": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "minWithdrawalRatio": 9900,
+        "defaultSyncWeight": 2,
+        "defaultAllowedExitDelay": 345600,
+        "legacyEaBondCurve": [
+          [
+            1,
+            1500000000000000000
+          ],
+          [
+            2,
+            1300000000000000000
+          ]
+        ],
+        "queueLowestPriority": 5,
+        "identifiedCommunityStakersGateBondCurve": [
+          [
+            1,
+            1500000000000000000
+          ],
+          [
+            2,
+            1300000000000000000
+          ]
+        ],
+        "verifierWcType": 1,
+        "identifiedCommunityStakersGateAllowedExitDelay": 432000,
+        "identifiedDVTClusterGeneralDelayedPenaltyAdditionalFine": 50000000000000000,
+        "circuitBreaker": "0x1B63Cb1A7BfBC1Bdad79998Ec70EfB85587e9f30",
+        "identifiedDVTClusterQueueMaxDeposits": 40,
+        "circuitBreakerPauser": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "identifiedCommunityStakersGateStrikesLifetimeFrames": 6,
+        "proxyAdmin": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "identifiedDVTClusterExitDelayFee": 50000000000000000,
+        "identifiedCommunityStakersGateSyncWeight": 2,
+        "identifiedCommunityStakersGateKeysLimit": "452312848583266388373324160190187140051835877600158453279131187530910662655",
+        "aragonAgent": "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "oracleReportEpochsPerFrame": 3
+      },
+      "Ejector": "0x8AC13cAa56f8350E73aC1dde5485008CfC3b17fC",
+      "ExitPenalties": "0xF845D6520aC37ebe46C69eAB5862c1B5acC33b6b",
+      "ExitPenaltiesImpl": "0xa28480BA07df06aC14dcA75DE0b083977d3B411a",
+      "FeeDistributor": "0x0910939AC204EcC5C5dfCDC11F715719A06276b5",
+      "FeeDistributorImpl": "0x5C85Ced91a9d8b7f466a508CD0B50F3e6F1BB8De",
+      "FeeOracle": "0x6b2974FF8cB41aBC533faf2817A27C22756fbCa7",
+      "FeeOracleImpl": "0x02121f50E0fA6A80262f15185EBa461B96625e76",
+      "HashConsensus": "0x7B0eb9ba8CC8d496645c7b2F7EA0E009f0c75e65",
+      "IdentifiedDVTClusterGate": "0xC26C90eC496Fc88C10fA3730E24336F35eD1de32",
+      "LidoLocator": "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      "ParametersRegistry": "0xA5420BA4D8966f346f8d03c27ae4623D4D3Bdf35",
+      "ParametersRegistryImpl": "0x1F504AD85FF84BD5B24C7A702AdB9C4288A635D7",
+      "PermissionlessGate": "0x06C625bb218fC01aCaDF00f0DC47CCdb76795051",
+      "ValidatorStrikes": "0xB6939c6B2EA1A549C6a7Fce88F0c2174b0a34F41",
+      "ValidatorStrikesImpl": "0x377daD7cC62Fad86FE85a2d4e963B3E416d80c73",
+      "Verifier": "0x5BC49e73FabE5FeD96e0630224208f65E2B0e198",
+      "VettedGate": "0x46cB56c9bDeBA06F10C723DcE6F95ff03A8ddf42",
+      "VettedGateFactory": "0x78C8354f35E70325075aA076c02601118a4C0C6d",
+      "VettedGateImpl": "0x3160667AEb82aE5175bB7A95f515FaaaeE889254",
+      "git-ref": "5ce77d414f8e1f7667744b33a7f941192a66bcd2",
+      "ExternalLibraries": {
+        "AssetRecovererLib": "0x6b477f8C48DA06B4021208570351B4588AFb860B",
+        "BondCurvesLib": "0xc9642383759b516F8efd8CEeee610d01e92F7845",
+        "DepositQueueOps": "0xe9BD6981fFA2845D5eF7C52C0e01F15AbFdD42Da",
+        "GeneralPenalty": "0xA654B7A0c3a1EFEA36e39C9E84BFaE87fc99d77d",
+        "NOAddresses": "0xDA7caA74614fa78159FC12c7B24393b60442335E",
+        "NodeOperatorOps": "0x918161a20Fc4412644bC860A093b5C990a511cc7",
+        "StakeTracker": "0x1bcA367E64FEFf3D9CBf5cBff21fA54aa49E4AB0",
+        "TopUpQueueOps": "0xABaA5A836daF4bB8aa4C960cb17952F7d8b31c4a",
+        "WithdrawnValidatorLib": "0x75136D1334fAD208357f3Ef5465D0d572d24bb46"
+      }
+    }
+  },
+  "srLib": {
+    "contract": "contracts/0.8.25/sr/SRLib.sol",
+    "address": "0xb3e5423e66265dBa2eD0fbA1B619d704c9B7A4e3",
+    "constructorArgs": []
+  },
+  "stakingRouter": {
+    "deployParameters": {
+      "maxEBType1": "32000000000000000000",
+      "maxEBType2": "2048000000000000000000",
+      "maxTopUpPerBlockGwei": 3200000000000
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x64FAA2328b668D95a48C53aBbfEB7158BfBE2c64",
+      "constructorArgs": [
+        "0x57425C0273f44516E4fba6e1f1d92a280420Fe75",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x684560a200000000000000000000000002b7c2608a39f15a0975ed9a7ecc4f6bd572c530010000000000000000000000f24436ec979db349f0135bf791951c4b79325ad7000000000000000000000000000000000000000000000000000002e90edd0000"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/sr/StakingRouter.sol",
+      "address": "0x57425C0273f44516E4fba6e1f1d92a280420Fe75",
+      "constructorArgs": [
+        "0x2D4542b8e94eBD1Aa3E42B1d56e9CF2e6b09f3E8",
+        "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "32000000000000000000",
+        "2048000000000000000000"
+      ]
+    }
+  },
+  "stakingVaultBeacon": {
+    "contract": "@openzeppelin/contracts-v5.2/proxy/beacon/UpgradeableBeacon.sol",
+    "address": "0x13888FEEd108864ADafb7cd99E7e320423d863A0",
+    "constructorArgs": [
+      "0x0c0bf005f546E14b4d777cC4Aa49187ec51a89a1",
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530"
+    ]
+  },
+  "stakingVaultFactory": {
+    "contract": "contracts/0.8.25/vaults/VaultFactory.sol",
+    "address": "0xD3649d06577E736C0eB720C3A8FeaA3069Ea3B4c",
+    "constructorArgs": [
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      "0x13888FEEd108864ADafb7cd99E7e320423d863A0",
+      "0x9C2e6bCBF82E3DEC86E1fb7560159047A81654a6",
+      "0x0000000000000000000000000000000000000000"
+    ]
+  },
+  "stakingVaultImplementation": {
+    "contract": "contracts/0.8.25/vaults/StakingVault.sol",
+    "address": "0x0c0bf005f546E14b4d777cC4Aa49187ec51a89a1",
+    "constructorArgs": [
+      "0x2D4542b8e94eBD1Aa3E42B1d56e9CF2e6b09f3E8"
+    ]
+  },
+  "tokenRebaseNotifier": {
+    "contract": "contracts/0.8.9/TokenRateNotifier.sol",
+    "address": "0xeE5E52Aec2BdAAf4b3D2547974C1F6B726879984",
+    "constructorArgs": [
+      "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+      "0x893bD6881869784282A7DbC1De785C2fe20C7524"
+    ]
+  },
+  "topUpGateway": {
+    "deployParameters": {
+      "maxValidatorsPerTopUp": 100,
+      "minBlockDistance": 75,
+      "maxRootAge": 300,
+      "targetBalanceGwei": 2046750000000,
+      "minTopUpGwei": 1000000000,
+      "gIFirstValidatorPrev": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "gIFirstValidatorCurr": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "pivotSlot": 0
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x1E8207f752Bf16Cfd679ecB332a2f1cDCfd16B93",
+      "constructorArgs": [
+        "0x37Ef059642F787d95698873A9591c44FF926803B",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x45ff4c8000000000000000000000000002b7c2608a39f15a0975ed9a7ecc4f6bd572c5300000000000000000000000000000000000000000000000000000000000000064000000000000000000000000000000000000000000000000000000000000004b000000000000000000000000000000000000000000000000000000000000012c000000000000000000000000000000000000000000000000000001dc8bce8380000000000000000000000000000000000000000000000000000000003b9aca00"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/TopUpGateway.sol",
+      "address": "0x37Ef059642F787d95698873A9591c44FF926803B",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "0x0000000000000000000000000000000000000000000000000096000000000028",
+        "0x0000000000000000000000000000000000000000000000000096000000000028",
+        0,
+        32
+      ]
+    }
+  },
+  "triggerableWithdrawalsGateway": {
+    "deployParameters": {
+      "maxExitRequestsLimit": 250,
+      "exitsPerFrame": 1,
+      "frameDurationInSec": 240
+    },
+    "contract": "contracts/0.8.9/TriggerableWithdrawalsGateway.sol",
+    "address": "0x41a286C545c663010E925c24112B6F4A268b6fF0",
+    "constructorArgs": [
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      250,
+      1,
+      240
+    ]
+  },
+  "validatorConsolidationRequests": {
+    "contract": "contracts/0.8.25/vaults/ValidatorConsolidationRequests.sol",
+    "address": "0xFBE3C2e2f6A094cF076bab3F755EeA163D3ba6dd",
+    "constructorArgs": [
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2"
+    ],
+    "validatorConsolidationRequests": "0xFBE3C2e2f6A094cF076bab3F755EeA163D3ba6dd"
+  },
+  "validatorExitDelayVerifier": {
+    "deployParameters": {
+      "gIFirstValidatorPrev": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "gIFirstValidatorCurr": "0x0000000000000000000000000000000000000000000000000096000000000028",
+      "gIFirstHistoricalSummaryPrev": "0x000000000000000000000000000000000000000000000000000000b600000018",
+      "gIFirstHistoricalSummaryCurr": "0x000000000000000000000000000000000000000000000000000000b600000018",
+      "gIFirstBlockRootInSummaryPrev": "0x000000000000000000000000000000000000000000000000000000000040000d",
+      "gIFirstBlockRootInSummaryCurr": "0x000000000000000000000000000000000000000000000000000000000040000d",
+      "firstSupportedSlot": 11649024,
+      "pivotSlot": 11649024,
+      "capellaSlot": 6209536,
+      "slotsPerHistoricalRoot": 8192,
+      "shardCommitteePeriodInSeconds": 98304
+    },
+    "contract": "contracts/0.8.25/ValidatorExitDelayVerifier.sol",
+    "address": "0x7Bf4Fa75641fFFA29B0b160246CC215360EDce45",
+    "constructorArgs": [
+      "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+      {
+        "gIFirstValidatorPrev": "0x0000000000000000000000000000000000000000000000000096000000000028",
+        "gIFirstValidatorCurr": "0x0000000000000000000000000000000000000000000000000096000000000028",
+        "gIFirstHistoricalSummaryPrev": "0x000000000000000000000000000000000000000000000000000000b600000018",
+        "gIFirstHistoricalSummaryCurr": "0x000000000000000000000000000000000000000000000000000000b600000018",
+        "gIFirstBlockRootInSummaryPrev": "0x000000000000000000000000000000000000000000000000000000000040000d",
+        "gIFirstBlockRootInSummaryCurr": "0x000000000000000000000000000000000000000000000000000000000040000d"
+      },
+      11649024,
+      11649024,
+      6209536,
+      8192,
+      32,
+      12,
+      1655733600,
+      98304
+    ]
+  },
+  "validatorsExitBusOracle": {
+    "deployParameters": {
+      "consensusVersion": 5,
+      "maxValidatorsPerReport": 600,
+      "maxExitBalanceEth": 358400,
+      "balancePerFrameEth": 32,
+      "frameDurationInSec": 48
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0xA4fd911207546a36B93C976790C94BEAe59b968D",
+      "constructorArgs": [
+        "0x2Da42F4d819107b2C594d21032EBc959cb09C984",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/oracle/ValidatorsExitBusOracle.sol",
+      "address": "0x2Da42F4d819107b2C594d21032EBc959cb09C984",
+      "constructorArgs": [
+        12,
+        1655733600,
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2"
+      ]
+    }
+  },
+  "vaultHub": {
+    "deployParameters": {
+      "maxRelativeShareLimitBP": 1000
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x6C97F77C19272E804E23A7dfaAaECd8389BE2a8b",
+      "constructorArgs": [
+        "0x565Fc9af25b300DA3C739ba56De776c70278E418",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.25/vaults/VaultHub.sol",
+      "address": "0x565Fc9af25b300DA3C739ba56De776c70278E418",
+      "constructorArgs": [
+        "0xD3023818cE68F28422472329036d0FcE4a924ca2",
+        "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+        "0xc7E1b4Fc591120Bd7Ad771C03BC1D94617268d9e",
+        1000
+      ]
+    }
+  },
+  "vestingParams": {
+    "unvestedTokensAmount": "0",
+    "start": 0,
+    "cliff": 0,
+    "end": 0,
+    "revokable": false,
+    "holders": {
+      "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530": "940000000000000000000000",
+      "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB": "60000000000000000000000"
+    }
+  },
+  "withdrawalQueueERC721": {
+    "deployParameters": {
+      "name": "Lido: stETH Withdrawal NFT",
+      "symbol": "unstETH",
+      "baseUri": null
+    },
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/OssifiableProxy.sol",
+      "address": "0x53F86703Dc96EE8a07A6a0040f8C41d065c737B4",
+      "constructorArgs": [
+        "0x491bbaAd49CD428D90c513869812bAe20AB7F7f9",
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x"
+      ]
+    },
+    "implementation": {
+      "contract": "contracts/0.8.9/WithdrawalQueueERC721.sol",
+      "address": "0x491bbaAd49CD428D90c513869812bAe20AB7F7f9",
+      "constructorArgs": [
+        "0xaA9c457C156A674436A46f9E34943b421175F7e6",
+        "Lido: stETH Withdrawal NFT",
+        "unstETH"
+      ]
+    }
+  },
+  "withdrawalVault": {
+    "proxy": {
+      "contract": "contracts/0.8.9/proxy/WithdrawalsManagerProxy.sol",
+      "address": "0xF24436eC979Db349f0135bf791951C4B79325AD7",
+      "constructorArgs": [
+        "0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530",
+        "0x03023a13c88D13477a60f5500D2a6Fa37fC74bDC"
+      ]
+    },
+    "address": "0xF24436eC979Db349f0135bf791951C4B79325AD7",
+    "implementation": {
+      "contract": "contracts/0.8.9/WithdrawalVault.sol",
+      "address": "0x593cdd73a3C3c2D5BBb626BAC2947290825408Ff",
+      "constructorArgs": [
+        "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37",
+        "0x48e0455F31FB309d92Cf1282C4e76ed05B30eCBB",
+        "0x41a286C545c663010E925c24112B6F4A268b6fF0",
+        "0x29b529913F2314b0505e328001cC3f2d25478410",
+        "0x00000961Ef480Eb55e80D19ad83579A64c007002",
+        "0x0000BBdDc7CE488642fb579F8B00f3a590007251"
+      ]
+    }
+  },
+  "wstETH": {
+    "contract": "contracts/0.6.12/WstETH.sol",
+    "address": "0xaA9c457C156A674436A46f9E34943b421175F7e6",
+    "constructorArgs": [
+      "0x9d168C4221298525fF6B3f27F43FfD698A6DEa37"
+    ]
+  }
+}

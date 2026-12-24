@@ -1,0 +1,11 @@
+{
+  "BridgePool": "0x79c18e7fba072ccd4f143b1e71482fd4e2728d5d",
+  "AcrossAdapter": "0xb869bb58aad0548a80e7ecbb6c38a40f4e932bfe",
+  "SkyPocket": "0x242d4c49ef1dbb780ebcd7294004570ddffbb128",
+  "SkyPsm": "0x87f445066545e923b733aa6b88c60d21383e5b94",
+  "SkyPsmSetup": "0x4613616241309085e7f5dd1a0e6f31c08767712e",
+  "SkyAdapter": "0x4e1ee03b8e505203d7c7e9009c4f4cb8fc92e217",
+  "AaveFeed_tUSDC": "0x64f23e5043b49ff1c1088e91ebecb9bc7d1040a7",
+  "AaveFeed_tUSDT": "0x5180a4178785f56c860d96d6ef45a791ef981592",
+  "AaveListing": "0x8672e1dae03e678729c7bf75428db77f9ae16247"
+}

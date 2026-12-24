@@ -1,0 +1,21 @@
+[profile.default]
+src = "src"
+out = "out"
+script = "script"
+libs = ["lib"]
+# Upstream builds with the optimizer at 200 runs; no global solc, the pragmas pin each graph
+# (0.6.12 for dss, 0.8.21 for USDS/sUSDS/LitePSM, as deployed on mainnet).
+optimizer = true
+optimizer_runs = 200
+fs_permissions = [
+    { access = "read", path = "./out" },
+    { access = "read-write", path = "./deployments" },
+    { access = "read", path = "../lib/protocol-store/out" },
+]
+
+[rpc_endpoints]
+sepolia = "https://ethereum-sepolia-rpc.publicnode.com"
+fork = "http://127.0.0.1:8562"
+
+[lint]
+lint_on_build = false

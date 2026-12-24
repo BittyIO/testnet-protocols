@@ -1,0 +1,28 @@
+# Compiler settings match lib/aave-v3-origin/foundry.toml so the deployed bytecode is Aave's audited build.
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc = "0.8.27"
+evm_version = "shanghai"
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+remappings = [
+    "aave-v3-origin/=lib/aave-v3-origin/src/",
+    "forge-std/=lib/aave-v3-origin/lib/forge-std/src/",
+    "solidity-utils/=lib/aave-v3-origin/lib/solidity-utils/src/",
+    "openzeppelin-contracts-upgradeable/=lib/aave-v3-origin/lib/solidity-utils/lib/openzeppelin-contracts-upgradeable/",
+    "openzeppelin-contracts/=lib/aave-v3-origin/lib/solidity-utils/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/",
+]
+# The adapter rehearsal loads protocol-store's compiled AaveV3Protocol rather than recompiling it here.
+fs_permissions = [
+    { access = "read-write", path = "./deployments" },
+    { access = "read", path = "../lib/protocol-store/out/AaveV3Protocol.sol" },
+]
+
+[rpc_endpoints]
+sepolia = "https://ethereum-sepolia-rpc.publicnode.com"
+fork = "http://127.0.0.1:8561"
