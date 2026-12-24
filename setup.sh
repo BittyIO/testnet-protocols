@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Gets what building and deploying need. `bridge/owner.sh` needs only the first line of it.
+# Gets what building and deploying need. The owner scripts need only the first line of it.
 #
 #   ./setup.sh tools   Foundry 1.10.1 into .tools (Sepolia's gas rules need it), nothing installed globally
 #   ./setup.sh         the tools, the libraries, and viem

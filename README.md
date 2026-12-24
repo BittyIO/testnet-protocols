@@ -6,17 +6,18 @@ Aave, Sky and Lido, so the smart wallet can be tested without depending on anybo
 | Folder | What |
 |---|---|
 | `test-coins` | The test dollars, shown as USDC and USDT in the apps |
-| `bridge` | Our bridge between the two testnets, the adapters for it and for Sky, and `owner.sh` |
+| `bridge` | Our bridge between the two testnets, the adapters for it and for Sky, and the owner scripts |
 | `aave`, `sky`, `lido` | Deployments of the real protocols on Sepolia, and their addresses |
 | `lib/protocol-store` | Bitty's adapters, as a submodule |
 
 ## Turning the protocols on (owner keys)
 
     git clone https://github.com/BittyIO/testnet-protocols && cd testnet-protocols
-    bridge/owner.sh
+    bridge/owner-protocols.sh   # with the key that deployed Aave and Sky (0x02b7...C530)
+    bridge/owner-guard.sh       # with the guard key (0x12EE...9823)
 
-It downloads the right Foundry into `.tools` and asks for two private keys, one after the other, without showing or
-keeping them. It can be run again: what is done is skipped. Needs macOS or Linux, and no submodules.
+Two scripts for two keys, on two machines if you like, in any order. Each downloads the right Foundry into `.tools`
+and asks for its private key, without showing or keeping it. They can be run again: what is done is skipped. Needs macOS or Linux, and no submodules.
 
 ## Building
 

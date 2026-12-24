@@ -16,4 +16,4 @@ Test: `../.tools/foundry-1.10.1/forge test`
 
 ## In the guards
 
-Done by `../bridge/owner.sh` for both testnets (category 13: stablecoin, tradeable, and accepted by the bridge).
+Done by `../bridge/owner-guard.sh` for both testnets (category 13: stablecoin, tradeable, and accepted by the bridge).

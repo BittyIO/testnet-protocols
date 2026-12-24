@@ -10,4 +10,4 @@ Base Sepolia. Addresses: `deployments/*.json`.
 - **Sky**: a second PSM for tUSDC on the same USDS and sUSDS. **Aave**: both coins listed on ../aave.
 
 Build: `../.tools/foundry-1.10.1/forge build`. Deploy (test wallet): `node tools/deploy.mts sepolia|base-sepolia`.
-Guard calls: `node tools/batches.mts`. Owner keys: `./owner.sh`.
+Guard calls: `node tools/batches.mts`. Owner keys: `./owner-protocols.sh`, `./owner-guard.sh`.
