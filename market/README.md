@@ -8,6 +8,8 @@ keeps the prices: its owner reports the real ones and it trades each pool to its
 which is what the guard values it by. The web server reports the prices every half hour, and for whatever is about to
 be traded (`src/lib/testnet-market.ts`).
 
+The apps offer WBTC on Sepolia only, and cbBTC, cbHYPE and cbZEC on Base Sepolia only.
+
 On Base Sepolia it also holds the ETH and USDT pools, and the Uniswap adapter is ours. On Sepolia those two pools are
 the web's own (`src/lib/testnet-pools.ts`).
 
