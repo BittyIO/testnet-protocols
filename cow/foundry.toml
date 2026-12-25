@@ -1,0 +1,31 @@
+[profile.default]
+src = "src/bitty"
+test = "test"
+out = "out"
+cache_path = "cache/bitty"
+libs = ["lib"]
+# The adapter builds as in protocol-store.
+solc = "0.8.34"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 10000
+via_ir = true
+bytecode_hash = "none"
+cbor_metadata = false
+allow_paths = ["../lib/protocol-store", "../lib/protocol-store/lib"]
+
+# CoW's own contracts, with the compiler they were released with.
+[profile.gpv2]
+src = "src/gpv2"
+test = "none"
+out = "out/gpv2"
+cache_path = "cache/gpv2"
+solc = "0.7.6"
+evm_version = "istanbul"
+optimizer = true
+optimizer_runs = 1000000
+via_ir = false
+bytecode_hash = "none"
+
+[lint]
+lint_on_build = false
