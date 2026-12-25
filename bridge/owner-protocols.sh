@@ -27,11 +27,11 @@ if [ "$aave" = 0x0000000000000000000000000000000000000000 ] || [ "$sky" = 0 ]; t
   ask 0x02b7c2608a39f15a0975eD9a7Ecc4F6BD572C530 "Aave and Sky on Sepolia"
   if [ "$aave" = 0x0000000000000000000000000000000000000000 ]; then
     GAS=300000 send "Aave: let the listing run once" $ACL 'addPoolAdmin(address)' "$(at sepolia AaveListing)"
-    GAS=12000000 send "Aave: list both coins" "$(at sepolia AaveListing)" 'execute()'
+    GAS=30000000 send "Aave: list both coins" "$(at sepolia AaveListing)" 'execute()'
   fi
   if [ "$sky" = 0 ]; then
     GAS=300000 send "Sky: let the setup run once" $VAT 'rely(address)' "$(at sepolia SkyPsmSetup)"
-    GAS=3000000 send "Sky: take our USDC" "$(at sepolia SkyPsmSetup)" 'run()'
+    GAS=10000000 send "Sky: take our USDC" "$(at sepolia SkyPsmSetup)" 'run()'
   fi
   unset PK
 fi
