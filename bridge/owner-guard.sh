@@ -16,9 +16,9 @@ ask() { # <address> <what>
 
 tl=tools/timelock.sh
 state() { $tl batch-status "$1" "$2" | sed 's/^op [^:]*: //'; }
-# The bridge and Earn first, then the market's tokens and CoW Swap: a file each, one operation of the timelock.
+# The bridge and Earn first, then the market's tokens, CoW Swap and Base Sepolia's Aave: a file each, one operation of the timelock.
 todo=()
-for f in "$PWD"/deployments/*.batch "$PWD"/../market/deployments/*.batch "$PWD"/../cow/deployments/*.batch; do
+for f in "$PWD"/deployments/*.batch "$PWD"/../market/deployments/*.batch "$PWD"/../cow/deployments/*.batch "$PWD"/../aave/deployments/*.batch; do
   n=$(basename "$f" .batch); n=${n%-[0-9]*}
   [ "$(state "$n" "$f")" = done ] || todo+=("$n|$f")
 done

@@ -24,5 +24,6 @@ fs_permissions = [
 ]
 
 [rpc_endpoints]
+base-sepolia = "https://base-sepolia-rpc.publicnode.com"
 sepolia = "https://ethereum-sepolia-rpc.publicnode.com"
 fork = "http://127.0.0.1:8561"

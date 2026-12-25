@@ -39,7 +39,7 @@ contract BittySepoliaListing is AaveV3Payload {
     WETH_FEED = wethFeed;
   }
 
-  function newListings() public view override returns (IEngine.Listing[] memory listings) {
+  function newListings() public view virtual override returns (IEngine.Listing[] memory listings) {
     // Mainnet-like stablecoin curve: a small borrow already gives a visible supply rate.
     IEngine.InterestRateInputData memory stableRates = IEngine.InterestRateInputData({
       optimalUsageRatio: 90_00,
@@ -98,7 +98,7 @@ contract BittySepoliaListing is AaveV3Payload {
       });
   }
 
-  function getPoolContext() public pure override returns (IEngine.PoolContext memory) {
+  function getPoolContext() public pure virtual override returns (IEngine.PoolContext memory) {
     return IEngine.PoolContext({networkName: 'Bitty Sepolia', networkAbbreviation: 'BitSep'});
   }
 

@@ -9,7 +9,7 @@ Aave, Sky and Lido, so the smart wallet can be tested without depending on anybo
 | `market` | Stand-ins for the mainnets' crypto, stocks and funds, with their pools and prices |
 | `bridge` | Our bridge between the two testnets, the adapters for it and for Sky, and the owner scripts |
 | `cow` | Our own CoW Swap for limit and TWAP orders, on both testnets |
-| `aave`, `sky`, `lido` | Deployments of the real protocols on Sepolia, and their addresses |
+| `aave`, `sky`, `lido` | Deployments of the real protocols on Sepolia, and Aave on Base Sepolia too, and their addresses |
 | `lib/protocol-store` | Bitty's adapters, as a submodule |
 
 ## Turning the protocols on (owner keys)

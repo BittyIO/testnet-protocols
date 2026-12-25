@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.34;
+
+// Protocol-store's own, unchanged: imported so that tools here have it compiled.
+import {AaveV3Protocol} from "store/protocols/AaveV3Protocol.sol";
