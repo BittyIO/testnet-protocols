@@ -1,0 +1,4 @@
+src/interfaces/=src/spark/interfaces/
+erc20-helpers/=src/erc20-helpers/
+openzeppelin-contracts/=../lib/protocol-store/lib/openzeppelin-contracts/
+forge-std/=../lib/protocol-store/lib/forge-std/src/

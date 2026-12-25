@@ -10,6 +10,7 @@ Aave, Sky and Lido, so the smart wallet can be tested without depending on anybo
 | `bridge` | Our bridge between the two testnets, the adapters for it and for Sky, and the owner scripts |
 | `cow` | Our own CoW Swap for limit and TWAP orders, on both testnets |
 | `aave`, `sky`, `lido` | Deployments of the real protocols on Sepolia, and Aave on Base Sepolia too, and their addresses |
+| `sky-base` | Sky on Base Sepolia, as Base has it: Spark's PSM3 between plain USDS and sUSDS tokens and our USDC |
 | `lib/protocol-store` | Bitty's adapters, as a submodule |
 
 ## Turning the protocols on (owner keys)
