@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # On the Mac with the guard key (0x12EE...9823): the guards of Sepolia and Base Sepolia take Bitty's test
 # coins, the stand-ins for the mainnets' tokens and stocks, and the protocols for them. It asks for the key without
-# showing it. Takes about five minutes.
+# showing it. Or takes it from $PK: PK=$PK bridge/owner-guard.sh Takes about five minutes.
 # Run again after a failure: what is done is skipped.
 set -euo pipefail
 cd "$(dirname "$0")"
 [ -x ../.tools/foundry-1.10.1/cast ] || ../setup.sh tools
 export PATH="$PWD/../.tools/foundry-1.10.1:$PATH"
 ask() { # <address> <what>
-  read -r -s -p "Private key of $1 ($2): " PK; echo; export PK
+  [ -n "${PK:-}" ] || { read -r -s -p "Private key of $1 ($2): " PK; echo; }
+  export PK
   local got; got=$(cast wallet address --private-key "$PK" 2>/dev/null || true)
   [ "$(tr A-Z a-z <<<"$got")" = "$(tr A-Z a-z <<<"$1")" ] || { echo "That is not the key of $1." >&2; exit 1; }
 }

@@ -18,7 +18,7 @@ Aave, Sky and Lido, so the smart wallet can be tested without depending on anybo
     bridge/owner-guard.sh       # with the guard key (0x12EE...9823)
 
 Two scripts for two keys, on two machines if you like, in any order. Each downloads the right Foundry into `.tools`
-and asks for its private key, without showing or keeping it. They can be run again: what is done is skipped. Needs macOS or Linux, and no submodules.
+and asks for its private key, without showing or keeping it. If the key is in `$PK` already: `PK=$PK bridge/owner-guard.sh`. They can be run again: what is done is skipped. Needs macOS or Linux, and no submodules.
 
 ## Building
 

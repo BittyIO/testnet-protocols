@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # On the Mac with the key that deployed Aave and Sky on Sepolia (0x02b7...C530): both take Bitty's test coins.
-# It asks for the key without showing it. Run again after a failure: what is done is skipped.
+# It asks for the key without showing it. Or takes it from $PK: PK=$PK bridge/owner-protocols.sh Run again after a failure: what is done is skipped.
 # The guards are the other script, owner-guard.sh; the order does not matter.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -13,7 +13,8 @@ VAT=0x55AF406Cf7C4e259a44C231B68F5fB8B385cb663
 TUSDC=0xEDa57f3871A2B416dcd2fCF1aE165B5216B715f7
 at() { sed -n "s/.*\"$2\": \"\(0x[0-9a-fA-F]*\)\".*/\1/p" "deployments/$1.json"; }
 ask() { # <address> <what>
-  read -r -s -p "Private key of $1 ($2): " PK; echo; export PK
+  [ -n "${PK:-}" ] || { read -r -s -p "Private key of $1 ($2): " PK; echo; }
+  export PK
   local got; got=$(cast wallet address --private-key "$PK" 2>/dev/null || true)
   [ "$(tr A-Z a-z <<<"$got")" = "$(tr A-Z a-z <<<"$1")" ] || { echo "That is not the key of $1." >&2; exit 1; }
 }
